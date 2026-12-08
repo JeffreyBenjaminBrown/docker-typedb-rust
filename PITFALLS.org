@@ -33,8 +33,12 @@ match the new tarball. Keep the Rust ~typedb-driver~ crate in the skg
 repo in step with the server's major version (see below).
 
 ** Rust
-Rust tooling comes from nixpkgs, and ~RUSTUP_HOME~ and ~CARGO_HOME~
-point at ~\/home/ubuntu~.
+Rust tooling comes from nixpkgs. ~RUSTUP_HOME~ points at
+~\/home/ubuntu~; ~CARGO_HOME~ at ~\/home/ubuntu/host/.cargo~, inside the
+project bind-mount, so that cargo's downloaded crates survive a
+rebuild (a project must gitignore ~/.cargo~). Build output does not
+live there: a ~target/~ survives only if its checkout is under
+~\/home/ubuntu/host~ too, so keep worktrees there.
 
 The skg server is /not/ built into the image; it is compiled at runtime
 from the mounted source tree. So the ~typedb-driver~ version lives in

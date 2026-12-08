@@ -284,7 +284,12 @@ pkgs.dockerTools.buildLayeredImage {
       "USER=ubuntu"
       "NPM_CONFIG_PREFIX=/home/ubuntu/.local/npm-global"
       "RUSTUP_HOME=/home/ubuntu/.rustup"
-      "CARGO_HOME=/home/ubuntu/.cargo"
+      # Inside the project bind-mount, like CLAUDE_CONFIG_DIR below, so
+      # the crates cargo downloads outlive a container rebuild. Every
+      # project mounted at /home/ubuntu/host keeps its own (skg's
+      # .gitignore lists /.cargo). Rust itself comes from nixpkgs, so
+      # nothing but cargo's caches lives here.
+      "CARGO_HOME=/home/ubuntu/host/.cargo"
       # Claude Code keeps ALL its state (history, sessions, credentials,
       # config) plus our shared user-level config (hooks/settings) under
       # CLAUDE_CONFIG_DIR. Pointing it inside the project bind-mount
