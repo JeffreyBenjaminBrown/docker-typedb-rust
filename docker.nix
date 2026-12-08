@@ -135,6 +135,16 @@ pkgs.dockerTools.buildLayeredImage {
     rustc
     nodejs_24
 
+    # Haskell: ghc, ghci and runghc. skg runs a user's herald schemes,
+    # Haskell scripts, with runghc, so the libraries such a script
+    # imports are put in GHC's own package database here: a script then
+    # needs no cabal project. (containers, text and bytestring ship with
+    # GHC; aeson, which reads and writes the JSON the server exchanges
+    # with the script, does not.) cabal-install is for anything bigger.
+    (haskellPackages.ghcWithPackages (hp: with hp; [
+      aeson containers text bytestring ]))
+    cabal-install
+
     # editors
     # Use emacsWithPackages so Magit is on the default load-path of the
     # `emacs` executable. Including `emacsPackages.magit` separately adds
