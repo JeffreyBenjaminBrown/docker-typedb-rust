@@ -135,7 +135,9 @@ homestate is gitignored because it contains credentials and session data.
 ~ghc~ comes from ~haskellPackages.ghcWithPackages~, not plain ~ghc~,
 so that ~aeson~ is in GHC's package database and a script run by
 ~runghc~ (as skg runs a user's herald schemes) can ~import
-Data.Aeson~ with no cabal project. A library a script needs that is
+Data.Aeson~ with no cabal project. ~mtl~, ~transformers~, ~free~ and
+~recursion-schemes~ are there for skg's ~dsl/~ (its proposed rule
+language), so it too builds with plain ~ghc~. A library a script needs that is
 not in that list is a rebuild of the image; ~cabal install --lib~
 inside the container would also work, but lands in ~/home/ubuntu~,
 which a rebuild discards.

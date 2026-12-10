@@ -140,9 +140,14 @@ pkgs.dockerTools.buildLayeredImage {
     # imports are put in GHC's own package database here: a script then
     # needs no cabal project. (containers, text and bytestring ship with
     # GHC; aeson, which reads and writes the JSON the server exchanges
-    # with the script, does not.) cabal-install is for anything bigger.
+    # with the script, does not.) mtl, transformers, free and
+    # recursion-schemes are for skg's proposed rule language (skg's
+    # 'dsl/' folder): its monads are transformer stacks over a batching
+    # query monad, built on free's free applicative, and its folds and
+    # unfolds are recursion-schemes'. cabal-install is for anything bigger.
     (haskellPackages.ghcWithPackages (hp: with hp; [
-      aeson containers text bytestring ]))
+      aeson containers text bytestring
+      mtl transformers free recursion-schemes ]))
     cabal-install
 
     # editors
