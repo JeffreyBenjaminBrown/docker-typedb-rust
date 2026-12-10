@@ -1,0 +1,820 @@
+=== date ===
+Thu May  7 10:22:06 PM -05 2026
+
+=== nix-build docker.nix ===
+these 7 derivations will be built:
+  /nix/store/066glzaqaqjzhajqjx5rm1357nw1ajqw-hode-base.json.drv
+  /nix/store/3iymlqhygi6sbiaqb147m27f722mfbdr-hode-customisation-layer.drv
+  /nix/store/ljhgkk29kq5qbf21s4w2p1db0nj4ccr6-excludePaths.drv
+  /nix/store/kjsiz25yqnw1nm5syiainw9yjb6jhizz-layers.json.drv
+  /nix/store/zyx6d45vp1h2hb0qngkd10qpwsd936zp-hode-conf.json.drv
+  /nix/store/vsawxbjx47v34llhl0ln8vzxs18m590h-stream-hode.drv
+  /nix/store/rbc1nq2crqzznnk3aln92lzlzivviffr-hode.tar.gz.drv
+building '/nix/store/066glzaqaqjzhajqjx5rm1357nw1ajqw-hode-base.json.drv'...
+building '/nix/store/3iymlqhygi6sbiaqb147m27f722mfbdr-hode-customisation-layer.drv'...
+/nix/store/5v7plscsjkc8b2xsfz4p0y4c2i97x85l-procps-4.0.6/bin:
+kill: Keeping existing link to coreutils
+uptime: Keeping existing link to coreutils
+share: File exists
+/nix/store/v7mjkia7ki79s5i24ldbzq1khalhgzk0-pkg-config-wrapper-0.29.2/nix-support:
+utils.bash: Keeping existing link to /nix/store/qd70v8g0561vm8m33kmnp79z00cgyi5n-gcc-wrapper-15.2.0/nix-support/utils.bash
+add-flags.sh: Keeping existing link to /nix/store/qd70v8g0561vm8m33kmnp79z00cgyi5n-gcc-wrapper-15.2.0/nix-support/add-flags.sh
+setup-hook: Keeping existing link to /nix/store/qd70v8g0561vm8m33kmnp79z00cgyi5n-gcc-wrapper-15.2.0/nix-support/setup-hook
+/nix/store/v2i1hgv567g3v91im5x4g5bff52143i0-cmake-4.1.2/nix-support:
+setup-hook: Keeping existing link to /nix/store/qd70v8g0561vm8m33kmnp79z00cgyi5n-gcc-wrapper-15.2.0/nix-support/setup-hook
+/nix/store/0r6k8xa2kgqyp3r4v2w7yrb80ma2iawm-python3-3.13.12/nix-support:
+setup-hook: Keeping existing link to /nix/store/qd70v8g0561vm8m33kmnp79z00cgyi5n-gcc-wrapper-15.2.0/nix-support/setup-hook
+/nix/store/xi8d79jz4vyz3m87rkngyrw569wvghxc-python3.13-pipx-1.8.0/nix-support:
+propagated-build-inputs: Keeping existing link to /nix/store/qd70v8g0561vm8m33kmnp79z00cgyi5n-gcc-wrapper-15.2.0/nix-support/propagated-build-inputs
+/nix/store/xxywqayx584zfal9d3h0smk5k2slyk44-emacs-30.2/nix-support:
+propagated-user-env-packages: Keeping existing link to /nix/store/v7mjkia7ki79s5i24ldbzq1khalhgzk0-pkg-config-wrapper-0.29.2/nix-support/propagated-user-env-packages
+setup-hook: Keeping existing link to /nix/store/qd70v8g0561vm8m33kmnp79z00cgyi5n-gcc-wrapper-15.2.0/nix-support/setup-hook
+/nix/store/fny2flhf38z36spg4vc0p83bqwgxpakp-emacs-magit-20260422.2206/nix-support:
+propagated-user-env-packages: Keeping existing link to /nix/store/v7mjkia7ki79s5i24ldbzq1khalhgzk0-pkg-config-wrapper-0.29.2/nix-support/propagated-user-env-packages
+propagated-build-inputs: Keeping existing link to /nix/store/qd70v8g0561vm8m33kmnp79z00cgyi5n-gcc-wrapper-15.2.0/nix-support/propagated-build-inputs
+/nix/store/arai359zvs0pg7p2gsrq4wlik2kxcq9h-alsa-lib-1.2.15.3-dev/nix-support:
+propagated-build-inputs: Keeping existing link to /nix/store/qd70v8g0561vm8m33kmnp79z00cgyi5n-gcc-wrapper-15.2.0/nix-support/propagated-build-inputs
+/nix/store/vn448hbsgbh0ahk1bjv2l16f5lhambiq-meson-1.10.2/nix-support:
+setup-hook: Keeping existing link to /nix/store/qd70v8g0561vm8m33kmnp79z00cgyi5n-gcc-wrapper-15.2.0/nix-support/setup-hook
+/nix/store/vvg707j9xgklk7j4yqa8s8zxzpgwypsq-ninja-1.13.2/nix-support:
+setup-hook: Keeping existing link to /nix/store/qd70v8g0561vm8m33kmnp79z00cgyi5n-gcc-wrapper-15.2.0/nix-support/setup-hook
+/nix/store/qlzp31gj2960c79izzsl4jk6r0z0p9xl-bin-sh/bin:
+sh: Keeping existing link to bash
+building '/nix/store/ljhgkk29kq5qbf21s4w2p1db0nj4ccr6-excludePaths.drv'...
+building '/nix/store/kjsiz25yqnw1nm5syiainw9yjb6jhizz-layers.json.drv'...
+structuredAttrs is enabled
+building '/nix/store/zyx6d45vp1h2hb0qngkd10qpwsd936zp-hode-conf.json.drv'...
+{
+  "architecture": "amd64",
+  "config": {
+    "Cmd": [
+      "/nix/store/4bwbk4an4bx7cb8xwffghvjjyfyl7m2i-bash-interactive-5.3p9/bin/bash"
+    ],
+    "Env": [
+      "PATH=/home/ubuntu/.local/npm-global/bin:/bin:/usr/bin",
+      "PKG_CONFIG_PATH=/nix/store/arai359zvs0pg7p2gsrq4wlik2kxcq9h-alsa-lib-1.2.15.3-dev/lib/pkgconfig:/nix/store/dy64cxaygvmjfznysgxk501yds8jij6s-openssl-3.6.1-dev/lib/pkgconfig:/nix/store/3yl2s5r3yph88imzbgbdrh8pbs9rcjcs-zlib-1.3.2-dev/lib/pkgconfig:/nix/store/n4912v5kzbc9bicq3pi865kdmhzdngxa-libgit2-1.9.2-dev/lib/pkgconfig:/nix/store/5c04s19in4y2ij0zzkh4y9gqys8rwgc4-libssh2-1.11.1-dev/lib/pkgconfig",
+      "SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt",
+      "NIX_SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt",
+      "LANG=C.UTF-8",
+      "LC_ALL=C.UTF-8",
+      "HOME=/home/ubuntu",
+      "USER=ubuntu",
+      "NPM_CONFIG_PREFIX=/home/ubuntu/.local/npm-global",
+      "RUSTUP_HOME=/home/ubuntu/.rustup",
+      "CARGO_HOME=/home/ubuntu/.cargo"
+    ],
+    "ExposedPorts": {
+      "1729/tcp": {}
+    },
+    "WorkingDir": "/home/ubuntu"
+  },
+  "os": "linux",
+  "store_dir": "/nix/store",
+  "from_image": null,
+  "store_layers": [
+    [
+      "/nix/store/yi9yjrv3bv63z0s08f06rkvbr28vkpyw-zlib-1.3.2-static"
+    ],
+    [
+      "/nix/store/wrxyd3k2f4bmh52pr5rpdjxxsm5r2qxm-gcc-15.2.0-libgcc"
+    ],
+    [
+      "/nix/store/m6bj8lny79pziwqdpb7q5g7iv65ivzcz-hwdata-0.406"
+    ],
+    [
+      "/nix/store/vv1ap6qaxdzpa4jqg71myxh5wcvnlqv8-git-2.53.0-doc"
+    ],
+    [
+      "/nix/store/3dhff5kkl5ankj1m7ahcw4qldcm2qcyh-iso-codes-4.20.1"
+    ],
+    [
+      "/nix/store/fjkx1l5cnskzrqacf08z7i8z17256w0j-glibc-2.42-61",
+      "/nix/store/sgswwrxkhdlfskklqp4gsbi2cskfg07c-libidn2-2.3.8",
+      "/nix/store/i4gg1f526vl5psg5nqniflj4v77vc1kd-libunistring-1.4.2",
+      "/nix/store/xx0z77494lfxr8qjwpck246fry05n3nm-xgcc-15.2.0-libgcc"
+    ],
+    [
+      "/nix/store/80nn32pysvx9g5gywqx73k3vrmr24968-libtool-2.5.4-lib"
+    ],
+    [
+      "/nix/store/hyai3q7gvdfppw4ky7s2mvhxvfyp5bh7-libffi-3.5.2"
+    ],
+    [
+      "/nix/store/2amncb4zvr32gm5d2i8m6gz29c02cn61-bzip2-1.0.8"
+    ],
+    [
+      "/nix/store/ixhlv41i2wpl84xgjcks061dz4yssbg3-zlib-1.3.2"
+    ],
+    [
+      "/nix/store/0ksa3i39aqkwdrh2q0s1svwymhc1w3dm-libxcrypt-4.5.2"
+    ],
+    [
+      "/nix/store/9srjnld6mqyrw99v6ds2ipz44h12cj44-fribidi-1.0.16"
+    ],
+    [
+      "/nix/store/bifwnk7bvspj2mqc1w7dcydz8lkvfy1q-acl-2.3.2",
+      "/nix/store/sl325r3s6d4gl9lmr2hwg2wgp2m0qs7c-attr-2.5.2"
+    ],
+    [
+      "/nix/store/51i8gqxqi70c60mis05pyz85z87f6pkz-util-linux-minimal-2.42-login"
+    ],
+    [
+      "/nix/store/j37n6ymc0l22rkw1338hpq29r38qima2-json-c-0.18"
+    ],
+    [
+      "/nix/store/yiw5hnsdql8zs25invyr8mgi1asy4lwy-libuv-1.52.1"
+    ],
+    [
+      "/nix/store/pa6n8nrmgq8jswk2pkrl5qprcls1r0ch-expat-2.7.5"
+    ],
+    [
+      "/nix/store/rnaq5b0la7pcq6hyf86iy8ihazgcamg6-gdbm-1.26-lib",
+      "/nix/store/b73wvf83q4cjwzz99pdanbl8qpfawr69-mailcap-2.1.54"
+    ],
+    [
+      "/nix/store/hmslvsxvs2ijb7iw5krdckai2im6vp2y-xz-5.8.3"
+    ],
+    [
+      "/nix/store/7ff90dag7i173s49c5m614wny2lpps1l-brotli-1.2.0-lib"
+    ],
+    [
+      "/nix/store/ygkyaqnzsz3pf7ly1g7ggh1bp5h86mcp-libxml2-2.15.1"
+    ],
+    [
+      "/nix/store/i27rhb3nr65rkrwz36bchkwmav6ggsmn-bash-5.3p9"
+    ],
+    [
+      "/nix/store/9lhr1c3l9qzv8pzp3idmii1nwvxxjys3-gzip-1.14"
+    ],
+    [
+      "/nix/store/khhzkpj9169ydnyg7jjrjx7s5ygdkcas-pcre2-10.46"
+    ],
+    [
+      "/nix/store/0minj1ypl50k4zl85gsngfw0z0y9ddg0-util-linux-minimal-2.42",
+      "/nix/store/291rd5nk7hkhcpzbh7pxqiz75xikdll3-util-linux-minimal-2.42-lib"
+    ],
+    [
+      "/nix/store/ij3kvmcm83z03wmmylzdr4kygnqp2hw2-libgcrypt-1.11.2-lib",
+      "/nix/store/kcx00cb65s35icjy6v1yanw75zv70ipx-libgpg-error-1.59"
+    ],
+    [
+      "/nix/store/wf7lr2hf43546jc5kwqh3dbxnpcnw1mn-gnugrep-3.12"
+    ],
+    [
+      "/nix/store/5m91jqg1526jzsahrgmd37k4ml3nc5l4-libx11-1.8.13",
+      "/nix/store/2krkc90x3ch0mgkk48fxlglq14nqapdr-libxau-1.0.12",
+      "/nix/store/fc1g44pg3i10wfzh3gb4m54pfgclsn76-libxcb-1.17.0",
+      "/nix/store/yr83qw7bdfdxf5lb2xmfs70qb5hap0hj-libxdmcp-1.1.5"
+    ],
+    [
+      "/nix/store/b47r32di2p2alprjnylsk9wg3m2gjd21-libxfixes-6.0.2"
+    ],
+    [
+      "/nix/store/n1ykqk7ibmp4h5r4x5fng4cn9wjlgj9y-libxext-1.3.7"
+    ],
+    [
+      "/nix/store/2iaawa9vbqas51lgpn4cjnnfdv74x8fn-ncurses-6.6",
+      "/nix/store/47h2ny0j1xbz879a9s7s55fyv3zawr3r-readline-8.3p3"
+    ],
+    [
+      "/nix/store/wnl69g3p3cb415xxxz09hfvrj624fg18-libxi-1.8.2"
+    ],
+    [
+      "/nix/store/i3p4h70l0qq32lizw0i4px8afn1y7g8w-systemd-minimal-libs-260.1"
+    ],
+    [
+      "/nix/store/aq1mmp3scqgc31ki5p8qbl0zjwc6a8kq-gmp-6.3.0",
+      "/nix/store/d760w95rdva7hgq9nis0wq12lrlkg8q1-isl-0.20",
+      "/nix/store/6cpr1x5ydr8cypwpds5a033vwd61l7wq-libmpc-1.4.0",
+      "/nix/store/09dza6zabfgf9wn44sx009ycwj5ssidp-mpfr-4.2.2"
+    ],
+    [
+      "/nix/store/fj2y23jg8sbjq029fmjxg3c75gdm459v-libusb-1.0.29"
+    ],
+    [
+      "/nix/store/5087xk8l09k90gddzw8y9b4yypyn23a5-sqlite-3.51.2"
+    ],
+    [
+      "/nix/store/fdqacryg2w9kiwb94c9rzfsyff4im8xj-libglvnd-1.7.0",
+      "/nix/store/ysbyz6zabjcg078ssp4l58mhgbr57pbz-wayland-1.24.0"
+    ],
+    [
+      "/nix/store/dc2kidkyva5gzkjkkbw7x13d8nx19cif-file-5.45"
+    ],
+    [
+      "/nix/store/wbyqkb1vpm41s4jb8pv0i9h4jv08xdrv-openssl-3.6.1"
+    ],
+    [
+      "/nix/store/133x0z91pizyk8zr4l2ccgqlclpkp1lj-nghttp3-1.15.0",
+      "/nix/store/g5sd94mk8w1a0wiipk81ri0prk136d32-ngtcp2-1.22.0"
+    ],
+    [
+      "/nix/store/si4q3zks5mn5jhzzyri9hhd3cv789vlm-gcc-15.2.0-lib"
+    ],
+    [
+      "/nix/store/k0rqiflg1vkn1kj96br5pfxj40p3srz4-zstd-1.5.7"
+    ],
+    [
+      "/nix/store/4bwbk4an4bx7cb8xwffghvjjyfyl7m2i-bash-interactive-5.3p9"
+    ],
+    [
+      "/nix/store/pf30k3mg7n6bibc1k6609gyq7glk00k2-glibc-2.42-61-bin",
+      "/nix/store/fbbw928argckfii0j322346ihmllg7a7-glibc-2.42-61-dev",
+      "/nix/store/6z76k3c19802b3w1rz4psfn7pd43n7i7-linux-headers-6.18.7"
+    ],
+    [
+      "/nix/store/s3pzr5zmznny2fscz6qiqw42gaymmd4n-kmod-31"
+    ],
+    [
+      "/nix/store/8w2bc84sdwzdb3ab31lyidax07kk4nlj-keyutils-1.6.3-lib",
+      "/nix/store/8cr60j6q7rqmcy4k8l6l1cay9579kd6y-krb5-1.22.1-lib",
+      "/nix/store/9lzm6krq5ikzbqbmazbh5jmzwph99rz3-libssh2-1.11.1",
+      "/nix/store/hms747x82q23p2g6r6kgzqf7li2ryk39-nghttp2-1.68.1-lib"
+    ],
+    [
+      "/nix/store/wkjkvkjiq3xccimja7a1nn2p78hjyav3-mbedtls-3.6.5"
+    ],
+    [
+      "/nix/store/jjxngswsb214vb58qx485jhmilf0kxxy-coreutils-9.10",
+      "/nix/store/5yypk94lvsbvskjz5xyav09j5ydxm8za-gmp-with-cxx-6.3.0"
+    ],
+    [
+      "/nix/store/1jx6xl1bn80av3xmiarlb8lnavmc4grs-libdrm-2.4.131",
+      "/nix/store/1wnga7gf22f16g35f5ig5ni9w045ix5v-libogg-1.3.6",
+      "/nix/store/hvp8495gl5845dyxaxvp766h89qfcxpn-libopus-1.6.1",
+      "/nix/store/nr89gm5nhqyg7zsb185lgpg2qw6b8rcx-libpciaccess-0.19",
+      "/nix/store/kfl7drgh1xahqsg8927y8cj6jwlcam8z-libtheora-1.2.0",
+      "/nix/store/x6dw3rlh07vdq35fhvr9bk0am77qm38z-libvorbis-1.3.7"
+    ],
+    [
+      "/nix/store/7y14m3wjjvdlw005mkicn75ifl3l9nlk-kmod-31-lib",
+      "/nix/store/bq88bkx76z609nxa7851j39n4b619y7q-util-linux-minimal-2.42-mount",
+      "/nix/store/9ypyz0im7mgjbzqx9hjwy4vjdfhfqc7d-util-linux-minimal-2.42-swap"
+    ],
+    [
+      "/nix/store/3innqpmxwvmr2vc8h51g47aqdl6zj2b4-alsa-lib-1.2.15.3",
+      "/nix/store/mxr9pa3wymy7593nhznd80m3hz496y86-alsa-topology-conf-1.2.5.1",
+      "/nix/store/6l2cp3l8m6p6h13jbjczi1qcg08gm903-alsa-ucm-conf-1.2.15.3"
+    ],
+    [
+      "/nix/store/jjxp3jp8fm449vpdz5pc18i430xw6ixd-libvpx-1.16.0"
+    ],
+    [
+      "/nix/store/zcmsivndca5wmam9nwnbjrm0zkgykwfz-glib-2.86.3",
+      "/nix/store/kdlv714j07803x3ynn2w4a44xi84bh0c-libselinux-3.10"
+    ],
+    [
+      "/nix/store/vdz5z5d4qvsfqdafihrfwzi5r7wr24lk-libwebp-1.6.0"
+    ],
+    [
+      "/nix/store/q6vaqszw8wb3m1wmq8p38qbgc03f969y-audit-4.1.2-unstable-2025-09-06-lib",
+      "/nix/store/9jc7n564rzmwqglgf3b6yahbm1zbmmfr-db-4.8.30",
+      "/nix/store/0v5qkwsrg20cmfa9a7nsjarifymdb15c-libcap-ng-0.9.2",
+      "/nix/store/qsdn4g854k8xnawghm7bq03dirq53mw4-linux-pam-1.7.1"
+    ],
+    [
+      "/nix/store/8k3z5xgcid7im93dqic97wjkgsn8rc4r-dav1d-1.5.3",
+      "/nix/store/wp2xv937c5fn1f2zwy5clp9dd228ls0j-giflib-5.2.2",
+      "/nix/store/ml8y91ckcp71x4c9qdx5l2zgrg520and-lerc-4.1.0",
+      "/nix/store/iw12p93v3gbbz9n7v20qy5hyzahzfy4z-libdeflate-1.25",
+      "/nix/store/6w9m0a1v9kx40q341wq4y337s8csqhyn-libtiff-4.7.1",
+      "/nix/store/njiw4vf4dqdmc6mc85dscm0mszpb6vxs-libwebp-1.6.0"
+    ],
+    [
+      "/nix/store/44rldadal7sqwlnmcskhgw10m7vvkcxj-tree-sitter-0.26.8"
+    ],
+    [
+      "/nix/store/q39bv3q1brs9lfhp9wmb5vk4d6zr21mz-libaom-3.12.1",
+      "/nix/store/5zdqaj5pnmjxwlbnd784jpjdjnxhvhnh-libvmaf-3.0.0"
+    ],
+    [
+      "/nix/store/xah4fsfflvkx1h63ahzjyxrkicvmmv7g-dns-root-data-2025-04-14",
+      "/nix/store/1agm3iac17cykdmabxck60vwk5sjk4wc-gmp-with-cxx-6.3.0",
+      "/nix/store/iqxk6z95kyg1db1zv89z5rfhw42d033y-gnutls-3.8.12",
+      "/nix/store/zpi6wk9q1kk24nznhhkm1vb0hgb243dx-libevent-2.1.12",
+      "/nix/store/yrcvixbwzd225h3fs8ykl73492ldxgqn-libtasn1-4.21.0",
+      "/nix/store/pyyxq80mj4j7cxkrx7cvpwxk89473jjw-nettle-3.10.2",
+      "/nix/store/bvn9b89zcvg86i08g4h00kkp5wnv7dfs-p11-kit-0.26.2",
+      "/nix/store/88jjyvf8z5cw5hiix8ijd1qjd7jqsh2v-unbound-1.24.2-lib"
+    ],
+    [
+      "/nix/store/nywq4anm93j14x66hcrf1wss41lyg8c6-libarchive-3.8.6-lib"
+    ],
+    [
+      "/nix/store/pz6b64891m180yb4hadj1jjg3wm3ybng-curl-8.19.0",
+      "/nix/store/79kr7fafcvvmch13cyczpckz40159pk5-libpsl-0.21.5",
+      "/nix/store/g6q58mbnmi0f05xpm9nfvfhq963yv7wv-publicsuffix-list-0-unstable-2026-03-26"
+    ],
+    [
+      "/nix/store/qph045w6z4ss6l0awl1sh228gdx98xns-elfutils-0.194"
+    ],
+    [
+      "/nix/store/8xlwd35bpmj7n6bzjwfnr6vidpwicjdd-numactl-2.0.18",
+      "/nix/store/xzawmlr1k8lykw57v9fqb0m4i0fazm0r-x265-4.1"
+    ],
+    [
+      "/nix/store/a6i62g66943bzs4vcb2g69dj6dv712h7-libassuan-3.0.2",
+      "/nix/store/6k37b3i1gnq20xwdqr71h248zmfjkby1-libtpms-0.10.2",
+      "/nix/store/z8bp8277880269j9297qfycpl683p0ql-npth-1.8",
+      "/nix/store/ggnjxpakmyi3md87316vj0jg3lfib92n-pcsclite-2.4.1-lib",
+      "/nix/store/9m1jfsvl6lb4hdlf0av20m6rhcbw3s8h-tpm2-tss-4.1.3"
+    ],
+    [
+      "/nix/store/ypj27q94ay0ybq9aa14gk0cxjv9d7z4m-gettext-1.0"
+    ],
+    [
+      "/nix/store/h4x1f2sqjgs4qfbdhrsnb4d23bv0wiv6-cargo-nextest-0.9.133"
+    ],
+    [
+      "/nix/store/574yk616w63vrqixip1b9f6ndd816xd9-systemd-minimal-260.1"
+    ],
+    [
+      "/nix/store/yanmwp5f435ing2nbhwa4v0gdmpl2an1-dbus-1.16.2-lib"
+    ],
+    [
+      "/nix/store/0wcl9csd4li3na9z59j7g1igf2c1iz33-dejavu-fonts-minimal-2.37",
+      "/nix/store/v2krh8s71189dj04parw03g1w111ba87-fontconfig-2.17.1",
+      "/nix/store/bg6ms0vw071g1fdbx2my6bbzsk62p6vd-fontconfig-2.17.1-lib",
+      "/nix/store/zr22ggqbv79yv4y4wv06r4grla9h59yx-freetype-2.14.2",
+      "/nix/store/qik1sfr8z8w4ffrd21yv76z2nvwyhmn5-graphite2-1.3.14",
+      "/nix/store/rpd86021fc7q0mnzjrbcdnyi62qarql9-harfbuzz-12.3.0",
+      "/nix/store/lsln4vpc8spwmb96vjjmg4yd0krd2r7c-libjpeg-turbo-3.1.4",
+      "/nix/store/gsn3vddway3289p6mzy5shd1paly8dp4-libpng-apng-1.6.56"
+    ],
+    [
+      "/nix/store/p2vkw5s89ff1fs2d2rxqxiqil9s0jpcm-binutils-2.46",
+      "/nix/store/97mss3fkxaf0aprk2bllqan9n8cix1sh-binutils-2.46-lib"
+    ],
+    [
+      "/nix/store/0dmcpvbp2rvz8a7p2yhsrkpcb41kr6wl-icu4c-76.1"
+    ],
+    [
+      "/nix/store/ic7b9ni4f81807835k9cw3jb0ak31cpg-libgit2-1.9.2",
+      "/nix/store/n4912v5kzbc9bicq3pi865kdmhzdngxa-libgit2-1.9.2-dev",
+      "/nix/store/1l3lkw21rbjni57hkq2d3g4w6v5n21pk-libgit2-1.9.2-lib",
+      "/nix/store/5c04s19in4y2ij0zzkh4y9gqys8rwgc4-libssh2-1.11.1-dev"
+    ],
+    [
+      "/nix/store/hgvr4xvcqm4a06rq5scgcy6nlk5q89gd-cairo-1.18.4",
+      "/nix/store/p9v9m9k1yinv56mi1c1w5xjrl5asw6sh-libdatrie-2019-12-20-lib",
+      "/nix/store/6bhki1k3ck0azd4dlfpb1qs8fcb0a3qs-libthai-0.1.30",
+      "/nix/store/fhzi4zq4hy8hn2kywj06fbkcrha48291-libxft-2.3.9",
+      "/nix/store/dwavjjnzjmp7901n2s61kw40qw8c5rfc-libxrender-0.9.12",
+      "/nix/store/s7kkrijqj230fl10i0rax7l2fcfbqczm-lzo-2.10",
+      "/nix/store/w73ablb6d6j34k70h1m60lmdl7whnmik-pango-1.57.0",
+      "/nix/store/hywlq1sf1prbyrhqwf2sbamazp1hghk1-pixman-0.46.4"
+    ],
+    [
+      "/nix/store/xc6nj52vhg4ndmyxw7c5q6iqm8jzrwdm-perl-5.42.0"
+    ],
+    [
+      "/nix/store/5q4mr382nnradnixnhpw90gmf782v1sy-gsasl-2.2.2",
+      "/nix/store/70kx0pwli6yc3igym38j7bmiq1y34wkf-gss-1.0.4",
+      "/nix/store/r4imwf201h6ic8ccvw8nn6i5hkzcnl47-libidn-1.43",
+      "/nix/store/917svmi0zjviszcqsf7jqgp0ybbczynd-mailutils-3.21",
+      "/nix/store/1nis2n7lxla781hd4iiigr026rasf8c2-mariadb-connector-c-3.3.5",
+      "/nix/store/gv9f5p2x6s8zv7xl7252g4a6amr28xl2-shishi-1.0.3",
+      "/nix/store/zqw6809vhw401yjjalwwvvna9gv7bpl5-system-sendmail-1.0"
+    ],
+    [
+      "/nix/store/pkyvhnszc7h5nncashff6xqykb7d20zx-gdk-pixbuf-2.44.5",
+      "/nix/store/4cvbp49wlc9d7s6rivyz2s4fg8rrz9wd-librsvg-2.61.4"
+    ],
+    [
+      "/nix/store/h1nsgnfwvajckd7456z4n13p32r81p20-cyrus-sasl-2.1.28",
+      "/nix/store/w4laxzma2nr0spvc7qjz0dibaziybwas-db-5.3.28",
+      "/nix/store/hs39hllanqvg1bbl8zmd65s25i2c2sqc-gnupg-2.4.9",
+      "/nix/store/v6iv96b0mnbvk413v4ang9sw0kz67bk1-libksba-1.6.7",
+      "/nix/store/z4yz8jy4hipl0mvyj8dy77s5brajzviv-libsodium-1.0.21-unstable-2026-03-29",
+      "/nix/store/y0a1gj27dwn848c4yrlafdcha0191iba-openldap-2.6.13"
+    ],
+    [
+      "/nix/store/v2i1hgv567g3v91im5x4g5bff52143i0-cmake-4.1.2",
+      "/nix/store/6vg32l21p9ljx7r99xja6rraqp2gs31l-curl-8.19.0",
+      "/nix/store/fv55biiqmn8hm56p9jjbmw8dfi0j4ai2-rhash-1.4.6"
+    ],
+    [
+      "/nix/store/zb0vr338s1sq0c7a3ca5i4zx89kjzd4n-bluez-5.86",
+      "/nix/store/jacg9gprvvra7d3wdskq4cl3vra00gf9-ell-0.83",
+      "/nix/store/sg219gs48rwvlhs4dqnqrcsmh4vfmwsf-libical-3.0.20"
+    ],
+    [
+      "/nix/store/clqccv8lcy4rqrd15gc9l4l0r2dwncrz-cracklib-2.10.3",
+      "/nix/store/v7m00qyyqvwx9f5k1pjwbmvkjpwkjkdb-cryptsetup-2.8.6",
+      "/nix/store/rv6axa68r429ly38kjmkbyl1kypik0sz-gnupg-2.4.9",
+      "/nix/store/p7fgjbrlvxm4afsgrxsix1n826k74xr9-gnutar-1.35",
+      "/nix/store/6zvnkhqk669qn4srr8q6rgcx4pmy7iby-kbd-2.9.0",
+      "/nix/store/5qkqvm1a83mmr33dfrdzsizjfd0fadxx-kexec-tools-2.0.32",
+      "/nix/store/d5fwbdqfrv0yfd6b9m0zi3k6lv8lyng7-libapparmor-4.1.7",
+      "/nix/store/djz6hac80yh1jpynajq3rwsd3r034332-libbpf-1.6.3",
+      "/nix/store/k00ighhic3x8g7gsv919zay12hbv94hl-libcbor-0.13.0",
+      "/nix/store/clag0mwqa7x6gfiy6c12gqwr0pxyqk26-libfido2-1.16.0",
+      "/nix/store/vc0xg18r6wwi8bdpvh08fydy593jchwm-libmicrohttpd-1.0.2",
+      "/nix/store/rwln5xpxszr6b08p9zj0zcnnbplsg0vs-libpwquality-1.4.5-lib",
+      "/nix/store/2aajl8awipja7wyf8pjna7vfri18c6va-libseccomp-2.6.0-lib",
+      "/nix/store/4bfhmsiilfpar1y4dqfiwl2wbh0gkzkz-lvm2-2.03.38-lib",
+      "/nix/store/fy28r1ynjk65gnj898k9dabyvzz9mryc-lz4-1.10.0-lib",
+      "/nix/store/s9jsjmg9jkf8xpvbv01b64nqkcyxchj8-qrencode-4.1.1",
+      "/nix/store/9rpism89x6lyjcwzzkp6kana25rs03nn-systemd-260.1"
+    ],
+    [
+      "/nix/store/f8y05fj6bc52j6riwx0vq040jdb4mszb-libgccjit-15.2.0"
+    ],
+    [
+      "/nix/store/svisc9ygim813hpjvy6z634vxqscl2pd-cjson-1.7.19",
+      "/nix/store/drb83w6a58kq3i07icqvna1jjzhslqv5-dconf-0.49.0-lib",
+      "/nix/store/blqd7p311lzsbfvcyf0h2df964z9qbi2-fftw-single-3.3.10",
+      "/nix/store/cyp7q6z5ph5rwp9c5p6salvg5yy69rbp-flac-1.5.0",
+      "/nix/store/fyzvlrhpapp5cf7znizb3cyr6ak4sfa7-lame-3.100-lib",
+      "/nix/store/3j2yd136zgln9w2hsrvlmazyrhcnfri5-lcms2-2.18",
+      "/nix/store/h5nd970h141sc5n0sc2qp6k8h7plsfhr-libass-0.17.4",
+      "/nix/store/z9bd9j295kcfsailc3k9vzgypiikvgvr-libbluray-1.4.1",
+      "/nix/store/q58cl6y8kih736dw4spam1f5b633qxd1-libjack2-1.9.22",
+      "/nix/store/q609yrc76vk3kg074scpvwdkv5iw61f3-libmpg123-1.33.4",
+      "/nix/store/b5j93yj99560908mcxcr02ai079n1kyk-libopenmpt-0.8.6",
+      "/nix/store/rvx68qsgl3qm8wnyywbdkvh2gp47np5p-libpulseaudio-17.0",
+      "/nix/store/6bmlb3v7m02q7xl88nrba1j3x9hvd25f-librist-0.2.11",
+      "/nix/store/2rnk6byc0ljiqlzg3c04ks3kgsv2i3dk-libsamplerate-0.2.2",
+      "/nix/store/j2cqk5ini5aksyhl03ajj0zhd7sqw163-libsndfile-1.2.2",
+      "/nix/store/kf6q4l8inz4xm4lj0k4idmdcqxsn26fj-libssh-0.12.0",
+      "/nix/store/9x816s8i1g73wqij1njnbmglnvi7k9lh-mpg123-1.33.4",
+      "/nix/store/wyvwqxys4n5jn57mi67fhlv0fs5mmc17-ocl-icd-2.3.4",
+      "/nix/store/afscfpkv8md8avxbbv8yasx2wzgwv9ki-openapv-0.2.1.2",
+      "/nix/store/nrq3pjzsjd4w9vcpgk4a2wfjlqz4xxzw-openjpeg-2.5.4",
+      "/nix/store/lwr0grhbki9g9vwhik8l7s3aw4qhwd14-soxr-0.1.3",
+      "/nix/store/40w7hnyr74glrfallwn7h7658pylk1ns-speex-1.2.1",
+      "/nix/store/9vr9x4zwvqk8n7nvj1banq1ghdjiqrj0-speexdsp-1.2.1",
+      "/nix/store/rf6h509sjaagdr0d0ib6crwh82y69fqs-srt-1.5.4",
+      "/nix/store/aashrmrik71s10clwzrhqgwj3j1siwqq-svt-av1-3.1.2",
+      "/nix/store/qj87i2v62w7yz7zlj6ls392yp6w13g0k-v4l-utils-1.32.0",
+      "/nix/store/fknly1sp4y9qp5wg8pq90yc6nn9kwvq3-vid.stab-1.1.1-unstable-2025-08-21",
+      "/nix/store/zs7y2aadk71bawprdcn000az9y05s8nf-vulkan-loader-1.4.341.0",
+      "/nix/store/mj4sslc05hynx0f82lrc52gabx2ih7x3-x264-0-unstable-2025-01-03-lib",
+      "/nix/store/qhljpjxy6278yw8hlkl7swfi0bwvzbzd-xvidcore-1.3.7",
+      "/nix/store/bns4xkfiwd8vbxvznxfxf7zhfxxh0aiw-zimg-3.0.6",
+      "/nix/store/1pw7c103asivkjpf0snpsib53g79kakl-zvbi-0.2.44"
+    ],
+    [
+      "/nix/store/yw0fl2v8g35w2dii8phnr0fjb9nr1b0b-mpdecimal-4.0.1",
+      "/nix/store/0r6k8xa2kgqyp3r4v2w7yrb80ma2iawm-python3-3.13.12",
+      "/nix/store/cxjmhdbpy3bk12jc6lwpmcvlas76a7zm-tzdata-2026a"
+    ],
+    [
+      "/nix/store/vn448hbsgbh0ahk1bjv2l16f5lhambiq-meson-1.10.2"
+    ],
+    [
+      "/nix/store/k98p04gl9h8kwmyyl7g07xln007zi2w7-ada-3.4.4",
+      "/nix/store/mj1k1nsdqr0mp9wsnkg7blgh3xf5wssv-brotli-1.2.0",
+      "/nix/store/1x1msj33z37b65vlxbs51l7i4j92qn9h-brotli-1.2.0-dev",
+      "/nix/store/2zn3jw8xvvs4jqdxc43qc3h2fgx55qmz-c-ares-1.34.6",
+      "/nix/store/vgkpd3gpc09z4pz4wf4aqrzi2ch5p8ag-c-ares-1.34.6",
+      "/nix/store/jp0mf0756vlv1pzfg6ik0yq8bwkrm0w8-c-ares-1.34.6-dev",
+      "/nix/store/fga8simmllr8rlxql3qfb41620yh3n3p-icu4c-76.1-dev",
+      "/nix/store/h2fnj4cxg0319nqllmc97xdbq9hfhr0a-libev-4.33",
+      "/nix/store/92ihchql3w9pb0dgxlpj5pbm7sccf8vi-libuv-1.52.1-dev",
+      "/nix/store/rqm937a4rpsa6qdb86slfjkvm7h4wjd5-llhttp-9.3.1",
+      "/nix/store/sxm3gva62py9qxnhrm9bcb28gsclv7w5-llhttp-9.3.1-dev",
+      "/nix/store/8a06kxy9vc8mvz15ar9snyf9kdgjrjb6-nghttp2-1.68.1",
+      "/nix/store/762388ra9xjx2j8q4q1dipz183axz082-nghttp2-1.68.1-dev",
+      "/nix/store/ni7mc01gwsdsdman8flmhmaxvxmfyy0r-nghttp2-1.68.1-lib",
+      "/nix/store/d2xhslm8a0b1lk0p4plmyip3i194znhy-nghttp3-1.15.0-dev",
+      "/nix/store/yp754aaxmfqdag95053yax1fdaa4s9ck-ngtcp2-1.22.0-dev",
+      "/nix/store/2bslrww4ch7my47xxwabj1qy4acq4720-nodejs-slim-24.14.1",
+      "/nix/store/2di90l89y2ygdy3rbws7dhg9nrvd3pnx-openssl-3.6.1-bin",
+      "/nix/store/dy64cxaygvmjfznysgxk501yds8jij6s-openssl-3.6.1-dev",
+      "/nix/store/x0h231w78bnb7f28ha0qpk6mff9knaz2-simdjson-4.6.0",
+      "/nix/store/7h3zzk8yssskfnrhhj0jffsa7qcpzik8-simdutf-6.5.0",
+      "/nix/store/p9xsgqmzlxb3bkgbs05wbh1x7z73rs77-simdutf-8.1.0",
+      "/nix/store/67cm7qx8s210dwkq64vqbf3q9z62ddyg-sqlite-3.51.2-bin",
+      "/nix/store/jphqqkgn7swnppi4dgwxavd3fac51bvx-sqlite-3.51.2-dev",
+      "/nix/store/8vx4017b0nj6xqxi06c8zrddkhyyiwa4-uvwasi-0.0.23",
+      "/nix/store/3yl2s5r3yph88imzbgbdrh8pbs9rcjcs-zlib-1.3.2-dev",
+      "/nix/store/91jddg4g6788ilnk3kww8j8jhxhzk6d3-zstd-1.5.7-bin",
+      "/nix/store/vbqakw4shfcbmdxs6kkp3jmp9k5br94y-zstd-1.5.7-dev"
+    ],
+    [
+      "/nix/store/1d1cfwpg84gmfvjaf9nspdyj34cj5gg8-nodejs-slim-24.14.1-npm"
+    ],
+    [
+      "/nix/store/iq7xas5gq6dfhdnwar3x3rsv2qlb52sa-ffmpeg-headless-8.0.1-data",
+      "/nix/store/vrcabrcsnday2frdabpccbxvhsyhsc70-ffmpeg-headless-8.0.1-lib",
+      "/nix/store/7awdp120028a4l51y2qvyhq9plfj0mww-libva-minimal-2.23.0"
+    ],
+    [
+      "/nix/store/5q7nx3scq02s4wnjg028i9iv77ihqjz5-ffmpeg-8.0.1-data",
+      "/nix/store/c3q3hnqsp4b0l7fjx4q6ns4idw9pn6kv-ffmpeg-8.0.1-lib",
+      "/nix/store/9y62g5a1ya48llmv12kn6lrw7n8ylksp-libva-2.23.0",
+      "/nix/store/dhlza9wrwr1aqj6lzksng41c30l2bjva-libvdpau-1.5"
+    ],
+    [
+      "/nix/store/jy5nsymr5ydrmgckhxk27k1v3hacgam5-cdparanoia-iii-10.2",
+      "/nix/store/1xkcllaw96ap87pj4d68q4zv414fyiv1-graphene-1.10.8",
+      "/nix/store/cl0shrxzs1h3pzgfnn94yf8rd7823wnn-gst-plugins-base-1.26.11",
+      "/nix/store/vdkighb8xwiaj8jg8pcjyv38hj8fd5vl-gstreamer-1.26.11",
+      "/nix/store/zg8zpf6wnhf2fhc0bk90yy88ls378v48-libcap-2.77-lib",
+      "/nix/store/ylcr49l6abg499vs0xv5rxw7nwvqppzr-libunwind-1.8.3",
+      "/nix/store/3i7amp95b8la0p16m90m882f26vs0m2b-libxv-1.0.13",
+      "/nix/store/1zwqln9dq4ra70fkb8vmc61yx2dcyqpc-orc-0.4.41",
+      "/nix/store/r61id90vslikv365pkfg7icwcw7xhbvm-tremor-unstable-2018-03-16"
+    ],
+    [
+      "/nix/store/sanx9fg8mry8mq92zhlm5qvb83qlxrlx-gcc-15.2.0"
+    ],
+    [
+      "/nix/store/c0277k5giric1mn9dklllavbzvxl6hzb-git-2.53.0",
+      "/nix/store/af4a8i43kc2ss4rnmf0swkk2mprsw6xq-gnused-4.9",
+      "/nix/store/jz9nly3ma0kv1q2br8zdgdfyjpccw37r-perl5.42.0-Authen-SASL-2.1900",
+      "/nix/store/hfri44fcdg4b8fgiyd1ab560nghmvgyi-perl5.42.0-CGI-4.59",
+      "/nix/store/mixw20i0gcl56k81l6csxfhybzdk8y1h-perl5.42.0-CGI-Fast-2.16",
+      "/nix/store/r96m6svqrpxshabjsw7604xvn3gcch7r-perl5.42.0-Clone-0.46",
+      "/nix/store/d8rnl5kw9hp17zf33hw19bfnf20lxfda-perl5.42.0-Crypt-URandom-0.55",
+      "/nix/store/y9ppjphb3kf01xlaqaz01s79kfqwg2c6-perl5.42.0-Digest-HMAC-1.05",
+      "/nix/store/7z21j45bysmsk7f64mp7frs7iq4y84g3-perl5.42.0-Encode-Locale-1.05",
+      "/nix/store/k3y0mm0fr90jsbiyzsbj2lfplhkk6pal-perl5.42.0-FCGI-0.82",
+      "/nix/store/i4fwmzij9dkblwwq6inj7lvylmq5vmnx-perl5.42.0-FCGI-ProcManager-0.28",
+      "/nix/store/3qk526cgs7xkyb977agfxmjgvalnpczi-perl5.42.0-File-Listing-6.16",
+      "/nix/store/gvbfm79z2k5nhh0jmq9l4f1xc3sv9swp-perl5.42.0-HTML-Parser-3.81",
+      "/nix/store/vsaj7rk2w6fi3391kp34wcy95k6cp1qh-perl5.42.0-HTML-TagCloud-0.38",
+      "/nix/store/wrhiwnjvijpnkhkyinf7zx77awk7271v-perl5.42.0-HTML-Tagset-3.20",
+      "/nix/store/3w10agg7fab7nwy4wmkyklyd8kizrhgd-perl5.42.0-HTTP-CookieJar-0.014",
+      "/nix/store/383pa1wy14rhq91lz125jmg45phhkasc-perl5.42.0-HTTP-Cookies-6.10",
+      "/nix/store/paa1f27n79lp1mg9mqfqfcc9a0za7vnz-perl5.42.0-HTTP-Daemon-6.16",
+      "/nix/store/yxxph8xh5gz39p7zzc8v4hvk2901rhr9-perl5.42.0-HTTP-Date-6.06",
+      "/nix/store/z81k4h9j30nja35rhc48xyqzsyrdy8fg-perl5.42.0-HTTP-Message-6.45",
+      "/nix/store/pf2ilk69lcsnkgh0sprrr09ryas5zcmx-perl5.42.0-HTTP-Negotiate-6.01",
+      "/nix/store/j8jbs1aj3a6g4d1m6l91iq8l4xzsr5v7-perl5.42.0-IO-HTML-1.004",
+      "/nix/store/x4xf2fgs0mhswg56a175yikgv0zannmr-perl5.42.0-IO-Socket-SSL-2.083",
+      "/nix/store/lh9kf2labdfqad74mdpwlfc7abkz9svz-perl5.42.0-LWP-MediaTypes-6.04",
+      "/nix/store/dxgpcij3x8d6h35nj87zkhcplan2d4xl-perl5.42.0-Mozilla-CA-20230821",
+      "/nix/store/6l0gikykndsz6qcklqk41pvc28qrnxix-perl5.42.0-Net-HTTP-6.23",
+      "/nix/store/wdd0kdqx238aclhvvxg3ldh3ix63qq8p-perl5.42.0-Net-SMTP-SSL-1.04",
+      "/nix/store/1ikrswkzwsq5j79lsj2jd2fzg2xjz515-perl5.42.0-Net-SSLeay-1.92",
+      "/nix/store/p58rjda8vspsrhlzqxx4fs780gqjhj3j-perl5.42.0-TermReadKey-2.38",
+      "/nix/store/g6gi2zjsgiiabral8hifgzfnsn9w5av0-perl5.42.0-Test-Fatal-0.017",
+      "/nix/store/xqn3dzw1dbb2l67sanz10b4l0zrsksny-perl5.42.0-Test-Needs-0.002010",
+      "/nix/store/xmicbraabrp2s4yqcfl5gi1iynnd8q9l-perl5.42.0-Test-RequiresInternet-0.05",
+      "/nix/store/vqi3ldqzxfbchfjkrifwjiqgbd0xbi96-perl5.42.0-TimeDate-2.33",
+      "/nix/store/v4yrggjg621wjpphg37kzml4wsjc4p30-perl5.42.0-Try-Tiny-0.31",
+      "/nix/store/3vrp0d2x7lnd3viqxp14s7f6gpqygv2k-perl5.42.0-URI-5.21",
+      "/nix/store/803pxm5gf8kdv0kswyrvcp789b73xyav-perl5.42.0-WWW-RobotRules-6.02",
+      "/nix/store/37zq13p6yibadlnzr9vxbkfqyhb9b2ks-perl5.42.0-libnet-3.15",
+      "/nix/store/1913yhc4ngn7m319r458rcgs08ig6wpz-perl5.42.0-libwww-perl-6.72",
+      "/nix/store/9h5iymhcnnknwcg9b0if1aayvhsbpvck-zlib-ng-2.3.3"
+    ],
+    [
+      "/nix/store/mq8f6xph8mg4fjzddlk055xb6klfs94m-llvm-21.1.8-lib"
+    ],
+    [
+      "/nix/store/pniyiyzc6zw1ggic4dry458skn56clay-rustc-bootstrap-1.94.1"
+    ],
+    [
+      "/nix/store/7fxcpc9ymbl0bcg5f8fga8yik1cc7kgk-cargo-bootstrap-1.94.1",
+      "/nix/store/adgfwzzfmchph0h5ay9rg1i0k64bvrgk-rustc-bootstrap-wrapper-1.94.1"
+    ],
+    [
+      "/nix/store/bw3y1jl96xv3nplfv4hpzgij5l33jfdd-abseil-cpp-20260107.1",
+      "/nix/store/cbjl8jkaxxrwlv2aa72hzakhbk4rsw0s-avahi-0.8",
+      "/nix/store/cfkkpdrdd5llv7hzhs54g1zgqw544w95-fdk-aac-2.0.3",
+      "/nix/store/j7ilhb1igly7gyv2wvshix3yjxxks418-ffado-2.4.9",
+      "/nix/store/84crpkdlv33nx4kahqzkss83fvpp8x3q-fftw-double-3.3.10",
+      "/nix/store/lkbw0zs04b055d0fw5vis981m90by4rk-glibmm-2.66.8",
+      "/nix/store/vd3sap38n356p4z4sbfiq4zra5nw8bzx-gnum4-1.4.21",
+      "/nix/store/9z7b0aws2a4nlaqmqc0ib5wk83znivdb-gtest-1.17.0",
+      "/nix/store/9pl1wplry8iz7wazq2rchmpf1w2whw9c-ldacBT-2.0.2.3",
+      "/nix/store/x3bd0agpp4qj2b9nldykw5dxc9wm1ai1-libao-1.2.2",
+      "/nix/store/5n13kcsb3lzfbk8mymfvaq1zh9i5ri2k-libavc1394-0.5.4",
+      "/nix/store/s7i21xzvhcwb8qig4vy410d155zbahic-libcamera-0.7.0",
+      "/nix/store/85rzc6g81v3abbr09vcvp6yywlh22xkp-libcanberra-0.30",
+      "/nix/store/skxmb2l0d96nr3810ch8dyk5n50x4pm0-libconfig-1.8",
+      "/nix/store/s8hq0zmjmcihwip9hxq9jwqaacrq8w67-libdaemon-0.14",
+      "/nix/store/nk9nl20yag1nd1a1ypjvy39c2qcpcaxr-libebur128-1.2.6",
+      "/nix/store/h9k9yaax33bdzpzlmrvwvmg1bjs4ig5r-libfreeaptx-0.2.2",
+      "/nix/store/kmfagbfq5yjzwb8i1jyslndr829gz57z-libiec61883-1.2.0",
+      "/nix/store/bbcm631kh12750vwcbx193idqzqvsmj6-liblc3-1.1.3",
+      "/nix/store/lc6xmmwa5zs81zccsrp4qi775zn692sx-libmad-0.15.1b",
+      "/nix/store/ifknssksmkxg38g7g7bipwbjc4fy57vl-libmysofa-1.3.3",
+      "/nix/store/4cp1pgi042zq1lg6wkf9cjrjd1wsvlz3-libraw1394-2.1.2",
+      "/nix/store/4xbjwiy4cgccj7m0444w6aflrwdyp7am-libsigc++-2.12.1",
+      "/nix/store/a7a249mgz26lavqrm4ns1j9yi36x7yzh-libxml++-3.2.5",
+      "/nix/store/5by3i4053gppzf3ci7ygv1mj8gjhp6mk-libyaml-0.2.5",
+      "/nix/store/1gg0z09wfdslmc83jp43553hl15cc6g4-lilv-0.26.4",
+      "/nix/store/gkdgy79sz0xsyipy6g0arivxnk7hlwc4-lttng-ust-2.14.0",
+      "/nix/store/0k67iakk49mqs2302qclyaicw4sqhx6h-openfec-1.4.2.12",
+      "/nix/store/i97wd04w2z7amzxb5ivc0vkza932jz5a-opusfile-0.12",
+      "/nix/store/zgm9m3g0if8lh3h222p8bf9vr1jx2g5b-pipewire-1.6.3",
+      "/nix/store/c2fac9k162g7pb470jlpc7ns3jd0ziyr-roc-toolkit-0.4.0",
+      "/nix/store/zkbsxjfi5jfj6k8sm4qqa5nfg32zaas2-sbc-2.2",
+      "/nix/store/jq7h17jc9cgh41qcippv8m319k1k9r55-serd-0.32.8",
+      "/nix/store/5902dqx5q1xd8f3kzqkihvshd43m1kjx-sord-0.16.20",
+      "/nix/store/9aj25gx4z6pihmcarms1l71v14xnsi96-sox-unstable-2021-05-09-lib",
+      "/nix/store/qqxqc2mbd32y0scbg02pbxrr68nacs4y-spandsp-0.0.6",
+      "/nix/store/fsazksvbi2h8av7xcr8n65jmmpxy5n3y-sratom-0.6.22",
+      "/nix/store/dk9xsafvr6vhh8b28hbyq968aigm2m3f-wavpack-5.9.0",
+      "/nix/store/zgi77jarj1f80nhqppzaqy1m6vdz6dpf-webrtc-audio-processing-2.1",
+      "/nix/store/ixanzwhmp9bs1yn6hh7vfgbkfl4gasjk-zix-0.6.2"
+    ],
+    [
+      "/nix/store/kfwagnh6i1mysf7vxq679rzh30z9zj3g-binutils-wrapper-2.46",
+      "/nix/store/xxywqayx584zfal9d3h0smk5k2slyk44-emacs-30.2",
+      "/nix/store/hmszpzzhc207q0id52shxs44ylgbf3kg-expand-response-params",
+      "/nix/store/lakv43kv98sl6h0ba6wnyg513mcq61vl-gawk-5.4.0",
+      "/nix/store/bkm7cjzr3krvfi8gliljppbzxqwdgjg7-gpm-unstable-2020-06-17",
+      "/nix/store/qhw8zihdm481cvia6pd0kl2fmqk9mr2k-libice-1.1.2",
+      "/nix/store/07rdpwd0gxa48k7p7p9mk6h0s0p5zknc-libice-1.1.2-dev",
+      "/nix/store/21m9i67v6kl36l4s8jxcm95fkb7pfai1-libotf-0.9.16",
+      "/nix/store/wnmwabsnj34j46c579y0ypc29xjfxjwf-libsm-1.2.6",
+      "/nix/store/sl65d0g3k4f6v5w7xclx334zzcj1w533-libsm-1.2.6-dev",
+      "/nix/store/4303g76pqhl7r8a2xvci0b4bj47bfbjz-libx11-1.8.13-dev",
+      "/nix/store/r4980j0fwjmk84kcm04kmgxidic1mq6n-libxaw-1.0.16",
+      "/nix/store/knz201sy0wlyyilnviwn3y5d79d90nhx-libxaw3d-1.6.6",
+      "/nix/store/917cm887c5gz2c56ihys80mf2g8fkjj0-libxcursor-1.2.3",
+      "/nix/store/fkbxkhjwv5gwi7pxcvrvg41jy4igj5ml-libxmu-1.3.1",
+      "/nix/store/kx6a03qhg1n9hbdbiikqyaaib92vj00p-libxmu-1.3.1-dev",
+      "/nix/store/y56zqz43cg436avd4fw2w8y96568d6sr-libxpm-3.5.18",
+      "/nix/store/8crm1m4x7xqq7nsp9p1war9scj2pjry3-libxrandr-1.5.5",
+      "/nix/store/vqisl3q8b600dhrpj2a12bk4r5vzn3g4-libxt-1.3.1",
+      "/nix/store/vd0i6w0g7wgj621lpzc2dsld42fsvh6c-libxt-1.3.1-dev",
+      "/nix/store/jrz0df0ah1jqpabvddhglmgmlcmfgy4k-m17n-db-1.8.10",
+      "/nix/store/0d9anarmdi23912vp84hig58fn688xf6-m17n-lib-1.8.6",
+      "/nix/store/9v2ycc75prr9w38r01kix2k2d9jzg4an-ncompress-5.0",
+      "/nix/store/mvyxqkpyj2mgymljzj9bqi9bmz7ca5fk-xorgproto-2025.1"
+    ],
+    [
+      "/nix/store/h0bm0ddpc57am27ll62m23284i9an2h9-rustc-1.94.1"
+    ],
+    [
+      "/nix/store/z382dzkk7snk51ka6n4f3b953dcdm8fc-cargo-1.94.1",
+      "/nix/store/ph8jb0mw89p4lfshpp36z70l6r4kg3vh-rustc-wrapper-1.94.1"
+    ],
+    [
+      "/nix/store/d0m3vv3qlh4y1cqkdwbw5zk8dygfkqb8-all-plugins",
+      "/nix/store/arai359zvs0pg7p2gsrq4wlik2kxcq9h-alsa-lib-1.2.15.3-dev",
+      "/nix/store/gbnjk53cjg2vrqm5vkiiby1xn3ljlmiq-alsa-plugins-1.2.12",
+      "/nix/store/65w0lml27apri0vvsq7fnxwpbzzfgdi3-alsa-utils-1.2.14",
+      "/nix/store/1if4i93hh10jkg1qgas275s6pgkf8b7n-cargo-watch-8.5.3",
+      "/nix/store/sm2nq18jjqp4x0sxpl6lrvwl9rx6mvj2-curl-8.19.0-bin",
+      "/nix/store/g6a7agib4hbnvqcny05fk8dfjplw8nkb-dbus-1.16.2",
+      "/nix/store/hx084k7pgz4n0vgkvil9gbcnl8y6p1xf-diffutils-3.12",
+      "/nix/store/am3l5splg3x3yirl43zxkxkfvp6jmcwq-emacs-compat-30.1.0.1",
+      "/nix/store/vhj0dxn3ya2myl2bzdz02hkwv8ylk4m5-emacs-cond-let-20260201.1500",
+      "/nix/store/2hr69y3np9183ywfxvl7vb0fr2sshsxr-emacs-llama-20260301.1253",
+      "/nix/store/fny2flhf38z36spg4vc0p83bqwgxpakp-emacs-magit-20260422.2206",
+      "/nix/store/qhbk6msccbwglmpsmmc97n98p2d19x65-emacs-magit-section-20260422.2206",
+      "/nix/store/9a7464dkjzwbi6cgfcq2fi6kd77c2vrg-emacs-seq-2.24",
+      "/nix/store/8lwn58a6lrahsav3hlpbrc80h7p96kyn-emacs-transient-20260422.1646",
+      "/nix/store/2mf4v67vgr6sqzz6hyyxqpxvlv3wmc0i-emacs-with-editor-20260417.751",
+      "/nix/store/bvcks7c504qgxiiv9hj9c60w40cdi3ny-expand-response-params",
+      "/nix/store/vhsirn9m1ifmnw5g1qczzhvqkx6lw1if-findutils-4.10.0",
+      "/nix/store/qd70v8g0561vm8m33kmnp79z00cgyi5n-gcc-wrapper-15.2.0",
+      "/nix/store/b9jcqjd8gnxr87p7wc91lmbyd90kzlc1-glib-2.86.3-bin",
+      "/nix/store/0rn2xh3zciwdr8sjg79ir79dbr6lnmfb-gnumake-4.4.1",
+      "/nix/store/df79h6la9hpbvd739qzam20j2p2lqnyp-iproute2-6.19.0",
+      "/nix/store/m30dv4zq9hcyfhzn5m399rpknhp3fh1f-iptables-1.8.13-lib",
+      "/nix/store/qvhgrvqhx5xv4wda3q742kp6zl1walzr-less-692",
+      "/nix/store/d5f622hafn4r81b932h6yjj4wcz5hf96-libmnl-1.0.5",
+      "/nix/store/w0s7vax1154rjpc6mxr4shi9xv09qlf5-libnetfilter_conntrack-1.1.1",
+      "/nix/store/w2vppksmdq7c0hqs7pfz9ab7lw0g6ds4-libnfnetlink-1.0.2",
+      "/nix/store/xgjkmmyc1ixkp86w8hik1jnx2i2wjkpb-libsndfile-1.2.2-bin",
+      "/nix/store/vwrr1p03kkqjdq39fxvgq7a0aj2vqyq8-local-bin",
+      "/nix/store/vvg707j9xgklk7j4yqa8s8zxzpgwypsq-ninja-1.13.2",
+      "/nix/store/2xhh47awvfgslpm8fr66icvrwmjl0fia-nodejs-slim-24.14.1-corepack",
+      "/nix/store/zp564phiicll8d53d973gbh8y3iiwlm7-nss-cacert-3.121",
+      "/nix/store/jx13ah7k2zp0w21r2qncpdji93ylcncl-pciutils-3.14.0",
+      "/nix/store/l4zmwc04khi0jvg4lyv3kiyk47wi0y88-pkg-config-0.29.2",
+      "/nix/store/v7mjkia7ki79s5i24ldbzq1khalhgzk0-pkg-config-wrapper-0.29.2",
+      "/nix/store/700xqbpmdb0l21vylk6fg0fmm65y0jap-portaudio-190700_20210406",
+      "/nix/store/5v7plscsjkc8b2xsfz4p0y4c2i97x85l-procps-4.0.6",
+      "/nix/store/77vzx967c0mx998kq8zyrqm7cjag08q7-psmisc-23.7",
+      "/nix/store/ik25jz1pdnx5lxqgggv2lk22yx5dv23p-python3.13-argcomplete-3.6.3",
+      "/nix/store/77p6rnrhbc14aaw7iwf6d7vxl89qa9kj-python3.13-click-8.3.1",
+      "/nix/store/f1y75jrywiwiz99pzgnwz01kfsw8j3vp-python3.13-packaging-25.0",
+      "/nix/store/xi8d79jz4vyz3m87rkngyrw569wvghxc-python3.13-pipx-1.8.0",
+      "/nix/store/3c57yd9s2lxww2vprdr8p22cxax3g97s-python3.13-platformdirs-4.5.1",
+      "/nix/store/bymlp4nc3avyv6k49lbz0lsdywg09hlf-python3.13-userpath-1.9.2",
+      "/nix/store/abq2d8kfixpmgn0sm843pf6jhv5s4qhg-ripgrep-15.1.0",
+      "/nix/store/rhkph0zp39zhbmm05pzv3w1didbvriwx-sound-files",
+      "/nix/store/pilsssjjdxvdphlg2h19p0bfx5q0jzkn-strip.sh",
+      "/nix/store/k80ibyg0agdknj6b3si2ff96hs4k2gfs-tree-2.3.2",
+      "/nix/store/qhw2wiwwmc8hscm80mjfzzlwy82l2j14-wget-1.25.0",
+      "/nix/store/j08h0dwj1l0whj5f5hs2iniavfkj5vns-which-2.23"
+    ]
+  ],
+  "customisation_layer": "/nix/store/vadr2wp24gh14kfrnmd0c2rhjjkgl7x0-hode-customisation-layer",
+  "repo_tag": "jeffreybbrown/hode:untested",
+  "created": "1970-01-01T00:00:01+00:00",
+  "mtime": "1970-01-01T00:00:01+00:00",
+  "uid": "0",
+  "gid": "0",
+  "uname": "root",
+  "gname": "root"
+}
+building '/nix/store/vsawxbjx47v34llhl0ln8vzxs18m590h-stream-hode.drv'...
+building '/nix/store/rbc1nq2crqzznnk3aln92lzlzivviffr-hode.tar.gz.drv'...
+No 'fromImage' provided
+Creating layer 1 from paths: ['/nix/store/yi9yjrv3bv63z0s08f06rkvbr28vkpyw-zlib-1.3.2-static']
+Creating layer 2 from paths: ['/nix/store/wrxyd3k2f4bmh52pr5rpdjxxsm5r2qxm-gcc-15.2.0-libgcc']
+Creating layer 3 from paths: ['/nix/store/m6bj8lny79pziwqdpb7q5g7iv65ivzcz-hwdata-0.406']
+Creating layer 4 from paths: ['/nix/store/vv1ap6qaxdzpa4jqg71myxh5wcvnlqv8-git-2.53.0-doc']
+Creating layer 5 from paths: ['/nix/store/3dhff5kkl5ankj1m7ahcw4qldcm2qcyh-iso-codes-4.20.1']
+Creating layer 6 from paths: ['/nix/store/fjkx1l5cnskzrqacf08z7i8z17256w0j-glibc-2.42-61', '/nix/store/sgswwrxkhdlfskklqp4gsbi2cskfg07c-libidn2-2.3.8', '/nix/store/i4gg1f526vl5psg5nqniflj4v77vc1kd-libunistring-1.4.2', '/nix/store/xx0z77494lfxr8qjwpck246fry05n3nm-xgcc-15.2.0-libgcc']
+Creating layer 7 from paths: ['/nix/store/80nn32pysvx9g5gywqx73k3vrmr24968-libtool-2.5.4-lib']
+Creating layer 8 from paths: ['/nix/store/hyai3q7gvdfppw4ky7s2mvhxvfyp5bh7-libffi-3.5.2']
+Creating layer 9 from paths: ['/nix/store/2amncb4zvr32gm5d2i8m6gz29c02cn61-bzip2-1.0.8']
+Creating layer 10 from paths: ['/nix/store/ixhlv41i2wpl84xgjcks061dz4yssbg3-zlib-1.3.2']
+Creating layer 11 from paths: ['/nix/store/0ksa3i39aqkwdrh2q0s1svwymhc1w3dm-libxcrypt-4.5.2']
+Creating layer 12 from paths: ['/nix/store/9srjnld6mqyrw99v6ds2ipz44h12cj44-fribidi-1.0.16']
+Creating layer 13 from paths: ['/nix/store/bifwnk7bvspj2mqc1w7dcydz8lkvfy1q-acl-2.3.2', '/nix/store/sl325r3s6d4gl9lmr2hwg2wgp2m0qs7c-attr-2.5.2']
+Creating layer 14 from paths: ['/nix/store/51i8gqxqi70c60mis05pyz85z87f6pkz-util-linux-minimal-2.42-login']
+Creating layer 15 from paths: ['/nix/store/j37n6ymc0l22rkw1338hpq29r38qima2-json-c-0.18']
+Creating layer 16 from paths: ['/nix/store/yiw5hnsdql8zs25invyr8mgi1asy4lwy-libuv-1.52.1']
+Creating layer 17 from paths: ['/nix/store/pa6n8nrmgq8jswk2pkrl5qprcls1r0ch-expat-2.7.5']
+Creating layer 18 from paths: ['/nix/store/rnaq5b0la7pcq6hyf86iy8ihazgcamg6-gdbm-1.26-lib', '/nix/store/b73wvf83q4cjwzz99pdanbl8qpfawr69-mailcap-2.1.54']
+Creating layer 19 from paths: ['/nix/store/hmslvsxvs2ijb7iw5krdckai2im6vp2y-xz-5.8.3']
+Creating layer 20 from paths: ['/nix/store/7ff90dag7i173s49c5m614wny2lpps1l-brotli-1.2.0-lib']
+Creating layer 21 from paths: ['/nix/store/ygkyaqnzsz3pf7ly1g7ggh1bp5h86mcp-libxml2-2.15.1']
+Creating layer 22 from paths: ['/nix/store/i27rhb3nr65rkrwz36bchkwmav6ggsmn-bash-5.3p9']
+Creating layer 23 from paths: ['/nix/store/9lhr1c3l9qzv8pzp3idmii1nwvxxjys3-gzip-1.14']
+Creating layer 24 from paths: ['/nix/store/khhzkpj9169ydnyg7jjrjx7s5ygdkcas-pcre2-10.46']
+Creating layer 25 from paths: ['/nix/store/0minj1ypl50k4zl85gsngfw0z0y9ddg0-util-linux-minimal-2.42', '/nix/store/291rd5nk7hkhcpzbh7pxqiz75xikdll3-util-linux-minimal-2.42-lib']
+Creating layer 26 from paths: ['/nix/store/ij3kvmcm83z03wmmylzdr4kygnqp2hw2-libgcrypt-1.11.2-lib', '/nix/store/kcx00cb65s35icjy6v1yanw75zv70ipx-libgpg-error-1.59']
+Creating layer 27 from paths: ['/nix/store/wf7lr2hf43546jc5kwqh3dbxnpcnw1mn-gnugrep-3.12']
+Creating layer 28 from paths: ['/nix/store/5m91jqg1526jzsahrgmd37k4ml3nc5l4-libx11-1.8.13', '/nix/store/2krkc90x3ch0mgkk48fxlglq14nqapdr-libxau-1.0.12', '/nix/store/fc1g44pg3i10wfzh3gb4m54pfgclsn76-libxcb-1.17.0', '/nix/store/yr83qw7bdfdxf5lb2xmfs70qb5hap0hj-libxdmcp-1.1.5']
+Creating layer 29 from paths: ['/nix/store/b47r32di2p2alprjnylsk9wg3m2gjd21-libxfixes-6.0.2']
+Creating layer 30 from paths: ['/nix/store/n1ykqk7ibmp4h5r4x5fng4cn9wjlgj9y-libxext-1.3.7']
+Creating layer 31 from paths: ['/nix/store/2iaawa9vbqas51lgpn4cjnnfdv74x8fn-ncurses-6.6', '/nix/store/47h2ny0j1xbz879a9s7s55fyv3zawr3r-readline-8.3p3']
+Creating layer 32 from paths: ['/nix/store/wnl69g3p3cb415xxxz09hfvrj624fg18-libxi-1.8.2']
+Creating layer 33 from paths: ['/nix/store/i3p4h70l0qq32lizw0i4px8afn1y7g8w-systemd-minimal-libs-260.1']
+Creating layer 34 from paths: ['/nix/store/aq1mmp3scqgc31ki5p8qbl0zjwc6a8kq-gmp-6.3.0', '/nix/store/d760w95rdva7hgq9nis0wq12lrlkg8q1-isl-0.20', '/nix/store/6cpr1x5ydr8cypwpds5a033vwd61l7wq-libmpc-1.4.0', '/nix/store/09dza6zabfgf9wn44sx009ycwj5ssidp-mpfr-4.2.2']
+Creating layer 35 from paths: ['/nix/store/fj2y23jg8sbjq029fmjxg3c75gdm459v-libusb-1.0.29']
+Creating layer 36 from paths: ['/nix/store/5087xk8l09k90gddzw8y9b4yypyn23a5-sqlite-3.51.2']
+Creating layer 37 from paths: ['/nix/store/fdqacryg2w9kiwb94c9rzfsyff4im8xj-libglvnd-1.7.0', '/nix/store/ysbyz6zabjcg078ssp4l58mhgbr57pbz-wayland-1.24.0']
+Creating layer 38 from paths: ['/nix/store/dc2kidkyva5gzkjkkbw7x13d8nx19cif-file-5.45']
+Creating layer 39 from paths: ['/nix/store/wbyqkb1vpm41s4jb8pv0i9h4jv08xdrv-openssl-3.6.1']
+Creating layer 40 from paths: ['/nix/store/133x0z91pizyk8zr4l2ccgqlclpkp1lj-nghttp3-1.15.0', '/nix/store/g5sd94mk8w1a0wiipk81ri0prk136d32-ngtcp2-1.22.0']
+Creating layer 41 from paths: ['/nix/store/si4q3zks5mn5jhzzyri9hhd3cv789vlm-gcc-15.2.0-lib']
+Creating layer 42 from paths: ['/nix/store/k0rqiflg1vkn1kj96br5pfxj40p3srz4-zstd-1.5.7']
+Creating layer 43 from paths: ['/nix/store/4bwbk4an4bx7cb8xwffghvjjyfyl7m2i-bash-interactive-5.3p9']
+Creating layer 44 from paths: ['/nix/store/pf30k3mg7n6bibc1k6609gyq7glk00k2-glibc-2.42-61-bin', '/nix/store/fbbw928argckfii0j322346ihmllg7a7-glibc-2.42-61-dev', '/nix/store/6z76k3c19802b3w1rz4psfn7pd43n7i7-linux-headers-6.18.7']
+Creating layer 45 from paths: ['/nix/store/s3pzr5zmznny2fscz6qiqw42gaymmd4n-kmod-31']
+Creating layer 46 from paths: ['/nix/store/8w2bc84sdwzdb3ab31lyidax07kk4nlj-keyutils-1.6.3-lib', '/nix/store/8cr60j6q7rqmcy4k8l6l1cay9579kd6y-krb5-1.22.1-lib', '/nix/store/9lzm6krq5ikzbqbmazbh5jmzwph99rz3-libssh2-1.11.1', '/nix/store/hms747x82q23p2g6r6kgzqf7li2ryk39-nghttp2-1.68.1-lib']
+Creating layer 47 from paths: ['/nix/store/wkjkvkjiq3xccimja7a1nn2p78hjyav3-mbedtls-3.6.5']
+Creating layer 48 from paths: ['/nix/store/jjxngswsb214vb58qx485jhmilf0kxxy-coreutils-9.10', '/nix/store/5yypk94lvsbvskjz5xyav09j5ydxm8za-gmp-with-cxx-6.3.0']
+Creating layer 49 from paths: ['/nix/store/1jx6xl1bn80av3xmiarlb8lnavmc4grs-libdrm-2.4.131', '/nix/store/1wnga7gf22f16g35f5ig5ni9w045ix5v-libogg-1.3.6', '/nix/store/hvp8495gl5845dyxaxvp766h89qfcxpn-libopus-1.6.1', '/nix/store/nr89gm5nhqyg7zsb185lgpg2qw6b8rcx-libpciaccess-0.19', '/nix/store/kfl7drgh1xahqsg8927y8cj6jwlcam8z-libtheora-1.2.0', '/nix/store/x6dw3rlh07vdq35fhvr9bk0am77qm38z-libvorbis-1.3.7']
+Creating layer 50 from paths: ['/nix/store/7y14m3wjjvdlw005mkicn75ifl3l9nlk-kmod-31-lib', '/nix/store/bq88bkx76z609nxa7851j39n4b619y7q-util-linux-minimal-2.42-mount', '/nix/store/9ypyz0im7mgjbzqx9hjwy4vjdfhfqc7d-util-linux-minimal-2.42-swap']
+Creating layer 51 from paths: ['/nix/store/3innqpmxwvmr2vc8h51g47aqdl6zj2b4-alsa-lib-1.2.15.3', '/nix/store/mxr9pa3wymy7593nhznd80m3hz496y86-alsa-topology-conf-1.2.5.1', '/nix/store/6l2cp3l8m6p6h13jbjczi1qcg08gm903-alsa-ucm-conf-1.2.15.3']
+Creating layer 52 from paths: ['/nix/store/jjxp3jp8fm449vpdz5pc18i430xw6ixd-libvpx-1.16.0']
+Creating layer 53 from paths: ['/nix/store/zcmsivndca5wmam9nwnbjrm0zkgykwfz-glib-2.86.3', '/nix/store/kdlv714j07803x3ynn2w4a44xi84bh0c-libselinux-3.10']
+Creating layer 54 from paths: ['/nix/store/vdz5z5d4qvsfqdafihrfwzi5r7wr24lk-libwebp-1.6.0']
+Creating layer 55 from paths: ['/nix/store/q6vaqszw8wb3m1wmq8p38qbgc03f969y-audit-4.1.2-unstable-2025-09-06-lib', '/nix/store/9jc7n564rzmwqglgf3b6yahbm1zbmmfr-db-4.8.30', '/nix/store/0v5qkwsrg20cmfa9a7nsjarifymdb15c-libcap-ng-0.9.2', '/nix/store/qsdn4g854k8xnawghm7bq03dirq53mw4-linux-pam-1.7.1']
+Creating layer 56 from paths: ['/nix/store/8k3z5xgcid7im93dqic97wjkgsn8rc4r-dav1d-1.5.3', '/nix/store/wp2xv937c5fn1f2zwy5clp9dd228ls0j-giflib-5.2.2', '/nix/store/ml8y91ckcp71x4c9qdx5l2zgrg520and-lerc-4.1.0', '/nix/store/iw12p93v3gbbz9n7v20qy5hyzahzfy4z-libdeflate-1.25', '/nix/store/6w9m0a1v9kx40q341wq4y337s8csqhyn-libtiff-4.7.1', '/nix/store/njiw4vf4dqdmc6mc85dscm0mszpb6vxs-libwebp-1.6.0']
+Creating layer 57 from paths: ['/nix/store/44rldadal7sqwlnmcskhgw10m7vvkcxj-tree-sitter-0.26.8']
+Creating layer 58 from paths: ['/nix/store/q39bv3q1brs9lfhp9wmb5vk4d6zr21mz-libaom-3.12.1', '/nix/store/5zdqaj5pnmjxwlbnd784jpjdjnxhvhnh-libvmaf-3.0.0']
+Creating layer 59 from paths: ['/nix/store/xah4fsfflvkx1h63ahzjyxrkicvmmv7g-dns-root-data-2025-04-14', '/nix/store/1agm3iac17cykdmabxck60vwk5sjk4wc-gmp-with-cxx-6.3.0', '/nix/store/iqxk6z95kyg1db1zv89z5rfhw42d033y-gnutls-3.8.12', '/nix/store/zpi6wk9q1kk24nznhhkm1vb0hgb243dx-libevent-2.1.12', '/nix/store/yrcvixbwzd225h3fs8ykl73492ldxgqn-libtasn1-4.21.0', '/nix/store/pyyxq80mj4j7cxkrx7cvpwxk89473jjw-nettle-3.10.2', '/nix/store/bvn9b89zcvg86i08g4h00kkp5wnv7dfs-p11-kit-0.26.2', '/nix/store/88jjyvf8z5cw5hiix8ijd1qjd7jqsh2v-unbound-1.24.2-lib']
+Creating layer 60 from paths: ['/nix/store/nywq4anm93j14x66hcrf1wss41lyg8c6-libarchive-3.8.6-lib']
+Creating layer 61 from paths: ['/nix/store/pz6b64891m180yb4hadj1jjg3wm3ybng-curl-8.19.0', '/nix/store/79kr7fafcvvmch13cyczpckz40159pk5-libpsl-0.21.5', '/nix/store/g6q58mbnmi0f05xpm9nfvfhq963yv7wv-publicsuffix-list-0-unstable-2026-03-26']
+Creating layer 62 from paths: ['/nix/store/qph045w6z4ss6l0awl1sh228gdx98xns-elfutils-0.194']
+Creating layer 63 from paths: ['/nix/store/8xlwd35bpmj7n6bzjwfnr6vidpwicjdd-numactl-2.0.18', '/nix/store/xzawmlr1k8lykw57v9fqb0m4i0fazm0r-x265-4.1']
+Creating layer 64 from paths: ['/nix/store/a6i62g66943bzs4vcb2g69dj6dv712h7-libassuan-3.0.2', '/nix/store/6k37b3i1gnq20xwdqr71h248zmfjkby1-libtpms-0.10.2', '/nix/store/z8bp8277880269j9297qfycpl683p0ql-npth-1.8', '/nix/store/ggnjxpakmyi3md87316vj0jg3lfib92n-pcsclite-2.4.1-lib', '/nix/store/9m1jfsvl6lb4hdlf0av20m6rhcbw3s8h-tpm2-tss-4.1.3']
+Creating layer 65 from paths: ['/nix/store/ypj27q94ay0ybq9aa14gk0cxjv9d7z4m-gettext-1.0']
+Creating layer 66 from paths: ['/nix/store/h4x1f2sqjgs4qfbdhrsnb4d23bv0wiv6-cargo-nextest-0.9.133']
+Creating layer 67 from paths: ['/nix/store/574yk616w63vrqixip1b9f6ndd816xd9-systemd-minimal-260.1']
+Creating layer 68 from paths: ['/nix/store/yanmwp5f435ing2nbhwa4v0gdmpl2an1-dbus-1.16.2-lib']
+Creating layer 69 from paths: ['/nix/store/0wcl9csd4li3na9z59j7g1igf2c1iz33-dejavu-fonts-minimal-2.37', '/nix/store/v2krh8s71189dj04parw03g1w111ba87-fontconfig-2.17.1', '/nix/store/bg6ms0vw071g1fdbx2my6bbzsk62p6vd-fontconfig-2.17.1-lib', '/nix/store/zr22ggqbv79yv4y4wv06r4grla9h59yx-freetype-2.14.2', '/nix/store/qik1sfr8z8w4ffrd21yv76z2nvwyhmn5-graphite2-1.3.14', '/nix/store/rpd86021fc7q0mnzjrbcdnyi62qarql9-harfbuzz-12.3.0', '/nix/store/lsln4vpc8spwmb96vjjmg4yd0krd2r7c-libjpeg-turbo-3.1.4', '/nix/store/gsn3vddway3289p6mzy5shd1paly8dp4-libpng-apng-1.6.56']
+Creating layer 70 from paths: ['/nix/store/p2vkw5s89ff1fs2d2rxqxiqil9s0jpcm-binutils-2.46', '/nix/store/97mss3fkxaf0aprk2bllqan9n8cix1sh-binutils-2.46-lib']
+Creating layer 71 from paths: ['/nix/store/0dmcpvbp2rvz8a7p2yhsrkpcb41kr6wl-icu4c-76.1']
+Creating layer 72 from paths: ['/nix/store/ic7b9ni4f81807835k9cw3jb0ak31cpg-libgit2-1.9.2', '/nix/store/n4912v5kzbc9bicq3pi865kdmhzdngxa-libgit2-1.9.2-dev', '/nix/store/1l3lkw21rbjni57hkq2d3g4w6v5n21pk-libgit2-1.9.2-lib', '/nix/store/5c04s19in4y2ij0zzkh4y9gqys8rwgc4-libssh2-1.11.1-dev']
+Creating layer 73 from paths: ['/nix/store/hgvr4xvcqm4a06rq5scgcy6nlk5q89gd-cairo-1.18.4', '/nix/store/p9v9m9k1yinv56mi1c1w5xjrl5asw6sh-libdatrie-2019-12-20-lib', '/nix/store/6bhki1k3ck0azd4dlfpb1qs8fcb0a3qs-libthai-0.1.30', '/nix/store/fhzi4zq4hy8hn2kywj06fbkcrha48291-libxft-2.3.9', '/nix/store/dwavjjnzjmp7901n2s61kw40qw8c5rfc-libxrender-0.9.12', '/nix/store/s7kkrijqj230fl10i0rax7l2fcfbqczm-lzo-2.10', '/nix/store/w73ablb6d6j34k70h1m60lmdl7whnmik-pango-1.57.0', '/nix/store/hywlq1sf1prbyrhqwf2sbamazp1hghk1-pixman-0.46.4']
+Creating layer 74 from paths: ['/nix/store/xc6nj52vhg4ndmyxw7c5q6iqm8jzrwdm-perl-5.42.0']
+Creating layer 75 from paths: ['/nix/store/5q4mr382nnradnixnhpw90gmf782v1sy-gsasl-2.2.2', '/nix/store/70kx0pwli6yc3igym38j7bmiq1y34wkf-gss-1.0.4', '/nix/store/r4imwf201h6ic8ccvw8nn6i5hkzcnl47-libidn-1.43', '/nix/store/917svmi0zjviszcqsf7jqgp0ybbczynd-mailutils-3.21', '/nix/store/1nis2n7lxla781hd4iiigr026rasf8c2-mariadb-connector-c-3.3.5', '/nix/store/gv9f5p2x6s8zv7xl7252g4a6amr28xl2-shishi-1.0.3', '/nix/store/zqw6809vhw401yjjalwwvvna9gv7bpl5-system-sendmail-1.0']
+Creating layer 76 from paths: ['/nix/store/pkyvhnszc7h5nncashff6xqykb7d20zx-gdk-pixbuf-2.44.5', '/nix/store/4cvbp49wlc9d7s6rivyz2s4fg8rrz9wd-librsvg-2.61.4']
+Creating layer 77 from paths: ['/nix/store/h1nsgnfwvajckd7456z4n13p32r81p20-cyrus-sasl-2.1.28', '/nix/store/w4laxzma2nr0spvc7qjz0dibaziybwas-db-5.3.28', '/nix/store/hs39hllanqvg1bbl8zmd65s25i2c2sqc-gnupg-2.4.9', '/nix/store/v6iv96b0mnbvk413v4ang9sw0kz67bk1-libksba-1.6.7', '/nix/store/z4yz8jy4hipl0mvyj8dy77s5brajzviv-libsodium-1.0.21-unstable-2026-03-29', '/nix/store/y0a1gj27dwn848c4yrlafdcha0191iba-openldap-2.6.13']
+Creating layer 78 from paths: ['/nix/store/v2i1hgv567g3v91im5x4g5bff52143i0-cmake-4.1.2', '/nix/store/6vg32l21p9ljx7r99xja6rraqp2gs31l-curl-8.19.0', '/nix/store/fv55biiqmn8hm56p9jjbmw8dfi0j4ai2-rhash-1.4.6']
+Creating layer 79 from paths: ['/nix/store/zb0vr338s1sq0c7a3ca5i4zx89kjzd4n-bluez-5.86', '/nix/store/jacg9gprvvra7d3wdskq4cl3vra00gf9-ell-0.83', '/nix/store/sg219gs48rwvlhs4dqnqrcsmh4vfmwsf-libical-3.0.20']
+Creating layer 80 from paths: ['/nix/store/clqccv8lcy4rqrd15gc9l4l0r2dwncrz-cracklib-2.10.3', '/nix/store/v7m00qyyqvwx9f5k1pjwbmvkjpwkjkdb-cryptsetup-2.8.6', '/nix/store/rv6axa68r429ly38kjmkbyl1kypik0sz-gnupg-2.4.9', '/nix/store/p7fgjbrlvxm4afsgrxsix1n826k74xr9-gnutar-1.35', '/nix/store/6zvnkhqk669qn4srr8q6rgcx4pmy7iby-kbd-2.9.0', '/nix/store/5qkqvm1a83mmr33dfrdzsizjfd0fadxx-kexec-tools-2.0.32', '/nix/store/d5fwbdqfrv0yfd6b9m0zi3k6lv8lyng7-libapparmor-4.1.7', '/nix/store/djz6hac80yh1jpynajq3rwsd3r034332-libbpf-1.6.3', '/nix/store/k00ighhic3x8g7gsv919zay12hbv94hl-libcbor-0.13.0', '/nix/store/clag0mwqa7x6gfiy6c12gqwr0pxyqk26-libfido2-1.16.0', '/nix/store/vc0xg18r6wwi8bdpvh08fydy593jchwm-libmicrohttpd-1.0.2', '/nix/store/rwln5xpxszr6b08p9zj0zcnnbplsg0vs-libpwquality-1.4.5-lib', '/nix/store/2aajl8awipja7wyf8pjna7vfri18c6va-libseccomp-2.6.0-lib', '/nix/store/4bfhmsiilfpar1y4dqfiwl2wbh0gkzkz-lvm2-2.03.38-lib', '/nix/store/fy28r1ynjk65gnj898k9dabyvzz9mryc-lz4-1.10.0-lib', '/nix/store/s9jsjmg9jkf8xpvbv01b64nqkcyxchj8-qrencode-4.1.1', '/nix/store/9rpism89x6lyjcwzzkp6kana25rs03nn-systemd-260.1']
+Creating layer 81 from paths: ['/nix/store/f8y05fj6bc52j6riwx0vq040jdb4mszb-libgccjit-15.2.0']
+Creating layer 82 from paths: ['/nix/store/svisc9ygim813hpjvy6z634vxqscl2pd-cjson-1.7.19', '/nix/store/drb83w6a58kq3i07icqvna1jjzhslqv5-dconf-0.49.0-lib', '/nix/store/blqd7p311lzsbfvcyf0h2df964z9qbi2-fftw-single-3.3.10', '/nix/store/cyp7q6z5ph5rwp9c5p6salvg5yy69rbp-flac-1.5.0', '/nix/store/fyzvlrhpapp5cf7znizb3cyr6ak4sfa7-lame-3.100-lib', '/nix/store/3j2yd136zgln9w2hsrvlmazyrhcnfri5-lcms2-2.18', '/nix/store/h5nd970h141sc5n0sc2qp6k8h7plsfhr-libass-0.17.4', '/nix/store/z9bd9j295kcfsailc3k9vzgypiikvgvr-libbluray-1.4.1', '/nix/store/q58cl6y8kih736dw4spam1f5b633qxd1-libjack2-1.9.22', '/nix/store/q609yrc76vk3kg074scpvwdkv5iw61f3-libmpg123-1.33.4', '/nix/store/b5j93yj99560908mcxcr02ai079n1kyk-libopenmpt-0.8.6', '/nix/store/rvx68qsgl3qm8wnyywbdkvh2gp47np5p-libpulseaudio-17.0', '/nix/store/6bmlb3v7m02q7xl88nrba1j3x9hvd25f-librist-0.2.11', '/nix/store/2rnk6byc0ljiqlzg3c04ks3kgsv2i3dk-libsamplerate-0.2.2', '/nix/store/j2cqk5ini5aksyhl03ajj0zhd7sqw163-libsndfile-1.2.2', '/nix/store/kf6q4l8inz4xm4lj0k4idmdcqxsn26fj-libssh-0.12.0', '/nix/store/9x816s8i1g73wqij1njnbmglnvi7k9lh-mpg123-1.33.4', '/nix/store/wyvwqxys4n5jn57mi67fhlv0fs5mmc17-ocl-icd-2.3.4', '/nix/store/afscfpkv8md8avxbbv8yasx2wzgwv9ki-openapv-0.2.1.2', '/nix/store/nrq3pjzsjd4w9vcpgk4a2wfjlqz4xxzw-openjpeg-2.5.4', '/nix/store/lwr0grhbki9g9vwhik8l7s3aw4qhwd14-soxr-0.1.3', '/nix/store/40w7hnyr74glrfallwn7h7658pylk1ns-speex-1.2.1', '/nix/store/9vr9x4zwvqk8n7nvj1banq1ghdjiqrj0-speexdsp-1.2.1', '/nix/store/rf6h509sjaagdr0d0ib6crwh82y69fqs-srt-1.5.4', '/nix/store/aashrmrik71s10clwzrhqgwj3j1siwqq-svt-av1-3.1.2', '/nix/store/qj87i2v62w7yz7zlj6ls392yp6w13g0k-v4l-utils-1.32.0', '/nix/store/fknly1sp4y9qp5wg8pq90yc6nn9kwvq3-vid.stab-1.1.1-unstable-2025-08-21', '/nix/store/zs7y2aadk71bawprdcn000az9y05s8nf-vulkan-loader-1.4.341.0', '/nix/store/mj4sslc05hynx0f82lrc52gabx2ih7x3-x264-0-unstable-2025-01-03-lib', '/nix/store/qhljpjxy6278yw8hlkl7swfi0bwvzbzd-xvidcore-1.3.7', '/nix/store/bns4xkfiwd8vbxvznxfxf7zhfxxh0aiw-zimg-3.0.6', '/nix/store/1pw7c103asivkjpf0snpsib53g79kakl-zvbi-0.2.44']
+Creating layer 83 from paths: ['/nix/store/yw0fl2v8g35w2dii8phnr0fjb9nr1b0b-mpdecimal-4.0.1', '/nix/store/0r6k8xa2kgqyp3r4v2w7yrb80ma2iawm-python3-3.13.12', '/nix/store/cxjmhdbpy3bk12jc6lwpmcvlas76a7zm-tzdata-2026a']
+Creating layer 84 from paths: ['/nix/store/vn448hbsgbh0ahk1bjv2l16f5lhambiq-meson-1.10.2']
+Creating layer 85 from paths: ['/nix/store/k98p04gl9h8kwmyyl7g07xln007zi2w7-ada-3.4.4', '/nix/store/mj1k1nsdqr0mp9wsnkg7blgh3xf5wssv-brotli-1.2.0', '/nix/store/1x1msj33z37b65vlxbs51l7i4j92qn9h-brotli-1.2.0-dev', '/nix/store/2zn3jw8xvvs4jqdxc43qc3h2fgx55qmz-c-ares-1.34.6', '/nix/store/vgkpd3gpc09z4pz4wf4aqrzi2ch5p8ag-c-ares-1.34.6', '/nix/store/jp0mf0756vlv1pzfg6ik0yq8bwkrm0w8-c-ares-1.34.6-dev', '/nix/store/fga8simmllr8rlxql3qfb41620yh3n3p-icu4c-76.1-dev', '/nix/store/h2fnj4cxg0319nqllmc97xdbq9hfhr0a-libev-4.33', '/nix/store/92ihchql3w9pb0dgxlpj5pbm7sccf8vi-libuv-1.52.1-dev', '/nix/store/rqm937a4rpsa6qdb86slfjkvm7h4wjd5-llhttp-9.3.1', '/nix/store/sxm3gva62py9qxnhrm9bcb28gsclv7w5-llhttp-9.3.1-dev', '/nix/store/8a06kxy9vc8mvz15ar9snyf9kdgjrjb6-nghttp2-1.68.1', '/nix/store/762388ra9xjx2j8q4q1dipz183axz082-nghttp2-1.68.1-dev', '/nix/store/ni7mc01gwsdsdman8flmhmaxvxmfyy0r-nghttp2-1.68.1-lib', '/nix/store/d2xhslm8a0b1lk0p4plmyip3i194znhy-nghttp3-1.15.0-dev', '/nix/store/yp754aaxmfqdag95053yax1fdaa4s9ck-ngtcp2-1.22.0-dev', '/nix/store/2bslrww4ch7my47xxwabj1qy4acq4720-nodejs-slim-24.14.1', '/nix/store/2di90l89y2ygdy3rbws7dhg9nrvd3pnx-openssl-3.6.1-bin', '/nix/store/dy64cxaygvmjfznysgxk501yds8jij6s-openssl-3.6.1-dev', '/nix/store/x0h231w78bnb7f28ha0qpk6mff9knaz2-simdjson-4.6.0', '/nix/store/7h3zzk8yssskfnrhhj0jffsa7qcpzik8-simdutf-6.5.0', '/nix/store/p9xsgqmzlxb3bkgbs05wbh1x7z73rs77-simdutf-8.1.0', '/nix/store/67cm7qx8s210dwkq64vqbf3q9z62ddyg-sqlite-3.51.2-bin', '/nix/store/jphqqkgn7swnppi4dgwxavd3fac51bvx-sqlite-3.51.2-dev', '/nix/store/8vx4017b0nj6xqxi06c8zrddkhyyiwa4-uvwasi-0.0.23', '/nix/store/3yl2s5r3yph88imzbgbdrh8pbs9rcjcs-zlib-1.3.2-dev', '/nix/store/91jddg4g6788ilnk3kww8j8jhxhzk6d3-zstd-1.5.7-bin', '/nix/store/vbqakw4shfcbmdxs6kkp3jmp9k5br94y-zstd-1.5.7-dev']
+Creating layer 86 from paths: ['/nix/store/1d1cfwpg84gmfvjaf9nspdyj34cj5gg8-nodejs-slim-24.14.1-npm']
+Creating layer 87 from paths: ['/nix/store/iq7xas5gq6dfhdnwar3x3rsv2qlb52sa-ffmpeg-headless-8.0.1-data', '/nix/store/vrcabrcsnday2frdabpccbxvhsyhsc70-ffmpeg-headless-8.0.1-lib', '/nix/store/7awdp120028a4l51y2qvyhq9plfj0mww-libva-minimal-2.23.0']
+Creating layer 88 from paths: ['/nix/store/5q7nx3scq02s4wnjg028i9iv77ihqjz5-ffmpeg-8.0.1-data', '/nix/store/c3q3hnqsp4b0l7fjx4q6ns4idw9pn6kv-ffmpeg-8.0.1-lib', '/nix/store/9y62g5a1ya48llmv12kn6lrw7n8ylksp-libva-2.23.0', '/nix/store/dhlza9wrwr1aqj6lzksng41c30l2bjva-libvdpau-1.5']
+Creating layer 89 from paths: ['/nix/store/jy5nsymr5ydrmgckhxk27k1v3hacgam5-cdparanoia-iii-10.2', '/nix/store/1xkcllaw96ap87pj4d68q4zv414fyiv1-graphene-1.10.8', '/nix/store/cl0shrxzs1h3pzgfnn94yf8rd7823wnn-gst-plugins-base-1.26.11', '/nix/store/vdkighb8xwiaj8jg8pcjyv38hj8fd5vl-gstreamer-1.26.11', '/nix/store/zg8zpf6wnhf2fhc0bk90yy88ls378v48-libcap-2.77-lib', '/nix/store/ylcr49l6abg499vs0xv5rxw7nwvqppzr-libunwind-1.8.3', '/nix/store/3i7amp95b8la0p16m90m882f26vs0m2b-libxv-1.0.13', '/nix/store/1zwqln9dq4ra70fkb8vmc61yx2dcyqpc-orc-0.4.41', '/nix/store/r61id90vslikv365pkfg7icwcw7xhbvm-tremor-unstable-2018-03-16']
+Creating layer 90 from paths: ['/nix/store/sanx9fg8mry8mq92zhlm5qvb83qlxrlx-gcc-15.2.0']
+Creating layer 91 from paths: ['/nix/store/c0277k5giric1mn9dklllavbzvxl6hzb-git-2.53.0', '/nix/store/af4a8i43kc2ss4rnmf0swkk2mprsw6xq-gnused-4.9', '/nix/store/jz9nly3ma0kv1q2br8zdgdfyjpccw37r-perl5.42.0-Authen-SASL-2.1900', '/nix/store/hfri44fcdg4b8fgiyd1ab560nghmvgyi-perl5.42.0-CGI-4.59', '/nix/store/mixw20i0gcl56k81l6csxfhybzdk8y1h-perl5.42.0-CGI-Fast-2.16', '/nix/store/r96m6svqrpxshabjsw7604xvn3gcch7r-perl5.42.0-Clone-0.46', '/nix/store/d8rnl5kw9hp17zf33hw19bfnf20lxfda-perl5.42.0-Crypt-URandom-0.55', '/nix/store/y9ppjphb3kf01xlaqaz01s79kfqwg2c6-perl5.42.0-Digest-HMAC-1.05', '/nix/store/7z21j45bysmsk7f64mp7frs7iq4y84g3-perl5.42.0-Encode-Locale-1.05', '/nix/store/k3y0mm0fr90jsbiyzsbj2lfplhkk6pal-perl5.42.0-FCGI-0.82', '/nix/store/i4fwmzij9dkblwwq6inj7lvylmq5vmnx-perl5.42.0-FCGI-ProcManager-0.28', '/nix/store/3qk526cgs7xkyb977agfxmjgvalnpczi-perl5.42.0-File-Listing-6.16', '/nix/store/gvbfm79z2k5nhh0jmq9l4f1xc3sv9swp-perl5.42.0-HTML-Parser-3.81', '/nix/store/vsaj7rk2w6fi3391kp34wcy95k6cp1qh-perl5.42.0-HTML-TagCloud-0.38', '/nix/store/wrhiwnjvijpnkhkyinf7zx77awk7271v-perl5.42.0-HTML-Tagset-3.20', '/nix/store/3w10agg7fab7nwy4wmkyklyd8kizrhgd-perl5.42.0-HTTP-CookieJar-0.014', '/nix/store/383pa1wy14rhq91lz125jmg45phhkasc-perl5.42.0-HTTP-Cookies-6.10', '/nix/store/paa1f27n79lp1mg9mqfqfcc9a0za7vnz-perl5.42.0-HTTP-Daemon-6.16', '/nix/store/yxxph8xh5gz39p7zzc8v4hvk2901rhr9-perl5.42.0-HTTP-Date-6.06', '/nix/store/z81k4h9j30nja35rhc48xyqzsyrdy8fg-perl5.42.0-HTTP-Message-6.45', '/nix/store/pf2ilk69lcsnkgh0sprrr09ryas5zcmx-perl5.42.0-HTTP-Negotiate-6.01', '/nix/store/j8jbs1aj3a6g4d1m6l91iq8l4xzsr5v7-perl5.42.0-IO-HTML-1.004', '/nix/store/x4xf2fgs0mhswg56a175yikgv0zannmr-perl5.42.0-IO-Socket-SSL-2.083', '/nix/store/lh9kf2labdfqad74mdpwlfc7abkz9svz-perl5.42.0-LWP-MediaTypes-6.04', '/nix/store/dxgpcij3x8d6h35nj87zkhcplan2d4xl-perl5.42.0-Mozilla-CA-20230821', '/nix/store/6l0gikykndsz6qcklqk41pvc28qrnxix-perl5.42.0-Net-HTTP-6.23', '/nix/store/wdd0kdqx238aclhvvxg3ldh3ix63qq8p-perl5.42.0-Net-SMTP-SSL-1.04', '/nix/store/1ikrswkzwsq5j79lsj2jd2fzg2xjz515-perl5.42.0-Net-SSLeay-1.92', '/nix/store/p58rjda8vspsrhlzqxx4fs780gqjhj3j-perl5.42.0-TermReadKey-2.38', '/nix/store/g6gi2zjsgiiabral8hifgzfnsn9w5av0-perl5.42.0-Test-Fatal-0.017', '/nix/store/xqn3dzw1dbb2l67sanz10b4l0zrsksny-perl5.42.0-Test-Needs-0.002010', '/nix/store/xmicbraabrp2s4yqcfl5gi1iynnd8q9l-perl5.42.0-Test-RequiresInternet-0.05', '/nix/store/vqi3ldqzxfbchfjkrifwjiqgbd0xbi96-perl5.42.0-TimeDate-2.33', '/nix/store/v4yrggjg621wjpphg37kzml4wsjc4p30-perl5.42.0-Try-Tiny-0.31', '/nix/store/3vrp0d2x7lnd3viqxp14s7f6gpqygv2k-perl5.42.0-URI-5.21', '/nix/store/803pxm5gf8kdv0kswyrvcp789b73xyav-perl5.42.0-WWW-RobotRules-6.02', '/nix/store/37zq13p6yibadlnzr9vxbkfqyhb9b2ks-perl5.42.0-libnet-3.15', '/nix/store/1913yhc4ngn7m319r458rcgs08ig6wpz-perl5.42.0-libwww-perl-6.72', '/nix/store/9h5iymhcnnknwcg9b0if1aayvhsbpvck-zlib-ng-2.3.3']
+Creating layer 92 from paths: ['/nix/store/mq8f6xph8mg4fjzddlk055xb6klfs94m-llvm-21.1.8-lib']
+Creating layer 93 from paths: ['/nix/store/pniyiyzc6zw1ggic4dry458skn56clay-rustc-bootstrap-1.94.1']
+Creating layer 94 from paths: ['/nix/store/7fxcpc9ymbl0bcg5f8fga8yik1cc7kgk-cargo-bootstrap-1.94.1', '/nix/store/adgfwzzfmchph0h5ay9rg1i0k64bvrgk-rustc-bootstrap-wrapper-1.94.1']
+Creating layer 95 from paths: ['/nix/store/bw3y1jl96xv3nplfv4hpzgij5l33jfdd-abseil-cpp-20260107.1', '/nix/store/cbjl8jkaxxrwlv2aa72hzakhbk4rsw0s-avahi-0.8', '/nix/store/cfkkpdrdd5llv7hzhs54g1zgqw544w95-fdk-aac-2.0.3', '/nix/store/j7ilhb1igly7gyv2wvshix3yjxxks418-ffado-2.4.9', '/nix/store/84crpkdlv33nx4kahqzkss83fvpp8x3q-fftw-double-3.3.10', '/nix/store/lkbw0zs04b055d0fw5vis981m90by4rk-glibmm-2.66.8', '/nix/store/vd3sap38n356p4z4sbfiq4zra5nw8bzx-gnum4-1.4.21', '/nix/store/9z7b0aws2a4nlaqmqc0ib5wk83znivdb-gtest-1.17.0', '/nix/store/9pl1wplry8iz7wazq2rchmpf1w2whw9c-ldacBT-2.0.2.3', '/nix/store/x3bd0agpp4qj2b9nldykw5dxc9wm1ai1-libao-1.2.2', '/nix/store/5n13kcsb3lzfbk8mymfvaq1zh9i5ri2k-libavc1394-0.5.4', '/nix/store/s7i21xzvhcwb8qig4vy410d155zbahic-libcamera-0.7.0', '/nix/store/85rzc6g81v3abbr09vcvp6yywlh22xkp-libcanberra-0.30', '/nix/store/skxmb2l0d96nr3810ch8dyk5n50x4pm0-libconfig-1.8', '/nix/store/s8hq0zmjmcihwip9hxq9jwqaacrq8w67-libdaemon-0.14', '/nix/store/nk9nl20yag1nd1a1ypjvy39c2qcpcaxr-libebur128-1.2.6', '/nix/store/h9k9yaax33bdzpzlmrvwvmg1bjs4ig5r-libfreeaptx-0.2.2', '/nix/store/kmfagbfq5yjzwb8i1jyslndr829gz57z-libiec61883-1.2.0', '/nix/store/bbcm631kh12750vwcbx193idqzqvsmj6-liblc3-1.1.3', '/nix/store/lc6xmmwa5zs81zccsrp4qi775zn692sx-libmad-0.15.1b', '/nix/store/ifknssksmkxg38g7g7bipwbjc4fy57vl-libmysofa-1.3.3', '/nix/store/4cp1pgi042zq1lg6wkf9cjrjd1wsvlz3-libraw1394-2.1.2', '/nix/store/4xbjwiy4cgccj7m0444w6aflrwdyp7am-libsigc++-2.12.1', '/nix/store/a7a249mgz26lavqrm4ns1j9yi36x7yzh-libxml++-3.2.5', '/nix/store/5by3i4053gppzf3ci7ygv1mj8gjhp6mk-libyaml-0.2.5', '/nix/store/1gg0z09wfdslmc83jp43553hl15cc6g4-lilv-0.26.4', '/nix/store/gkdgy79sz0xsyipy6g0arivxnk7hlwc4-lttng-ust-2.14.0', '/nix/store/0k67iakk49mqs2302qclyaicw4sqhx6h-openfec-1.4.2.12', '/nix/store/i97wd04w2z7amzxb5ivc0vkza932jz5a-opusfile-0.12', '/nix/store/zgm9m3g0if8lh3h222p8bf9vr1jx2g5b-pipewire-1.6.3', '/nix/store/c2fac9k162g7pb470jlpc7ns3jd0ziyr-roc-toolkit-0.4.0', '/nix/store/zkbsxjfi5jfj6k8sm4qqa5nfg32zaas2-sbc-2.2', '/nix/store/jq7h17jc9cgh41qcippv8m319k1k9r55-serd-0.32.8', '/nix/store/5902dqx5q1xd8f3kzqkihvshd43m1kjx-sord-0.16.20', '/nix/store/9aj25gx4z6pihmcarms1l71v14xnsi96-sox-unstable-2021-05-09-lib', '/nix/store/qqxqc2mbd32y0scbg02pbxrr68nacs4y-spandsp-0.0.6', '/nix/store/fsazksvbi2h8av7xcr8n65jmmpxy5n3y-sratom-0.6.22', '/nix/store/dk9xsafvr6vhh8b28hbyq968aigm2m3f-wavpack-5.9.0', '/nix/store/zgi77jarj1f80nhqppzaqy1m6vdz6dpf-webrtc-audio-processing-2.1', '/nix/store/ixanzwhmp9bs1yn6hh7vfgbkfl4gasjk-zix-0.6.2']
+Creating layer 96 from paths: ['/nix/store/kfwagnh6i1mysf7vxq679rzh30z9zj3g-binutils-wrapper-2.46', '/nix/store/xxywqayx584zfal9d3h0smk5k2slyk44-emacs-30.2', '/nix/store/hmszpzzhc207q0id52shxs44ylgbf3kg-expand-response-params', '/nix/store/lakv43kv98sl6h0ba6wnyg513mcq61vl-gawk-5.4.0', '/nix/store/bkm7cjzr3krvfi8gliljppbzxqwdgjg7-gpm-unstable-2020-06-17', '/nix/store/qhw8zihdm481cvia6pd0kl2fmqk9mr2k-libice-1.1.2', '/nix/store/07rdpwd0gxa48k7p7p9mk6h0s0p5zknc-libice-1.1.2-dev', '/nix/store/21m9i67v6kl36l4s8jxcm95fkb7pfai1-libotf-0.9.16', '/nix/store/wnmwabsnj34j46c579y0ypc29xjfxjwf-libsm-1.2.6', '/nix/store/sl65d0g3k4f6v5w7xclx334zzcj1w533-libsm-1.2.6-dev', '/nix/store/4303g76pqhl7r8a2xvci0b4bj47bfbjz-libx11-1.8.13-dev', '/nix/store/r4980j0fwjmk84kcm04kmgxidic1mq6n-libxaw-1.0.16', '/nix/store/knz201sy0wlyyilnviwn3y5d79d90nhx-libxaw3d-1.6.6', '/nix/store/917cm887c5gz2c56ihys80mf2g8fkjj0-libxcursor-1.2.3', '/nix/store/fkbxkhjwv5gwi7pxcvrvg41jy4igj5ml-libxmu-1.3.1', '/nix/store/kx6a03qhg1n9hbdbiikqyaaib92vj00p-libxmu-1.3.1-dev', '/nix/store/y56zqz43cg436avd4fw2w8y96568d6sr-libxpm-3.5.18', '/nix/store/8crm1m4x7xqq7nsp9p1war9scj2pjry3-libxrandr-1.5.5', '/nix/store/vqisl3q8b600dhrpj2a12bk4r5vzn3g4-libxt-1.3.1', '/nix/store/vd0i6w0g7wgj621lpzc2dsld42fsvh6c-libxt-1.3.1-dev', '/nix/store/jrz0df0ah1jqpabvddhglmgmlcmfgy4k-m17n-db-1.8.10', '/nix/store/0d9anarmdi23912vp84hig58fn688xf6-m17n-lib-1.8.6', '/nix/store/9v2ycc75prr9w38r01kix2k2d9jzg4an-ncompress-5.0', '/nix/store/mvyxqkpyj2mgymljzj9bqi9bmz7ca5fk-xorgproto-2025.1']
+Creating layer 97 from paths: ['/nix/store/h0bm0ddpc57am27ll62m23284i9an2h9-rustc-1.94.1']
+Creating layer 98 from paths: ['/nix/store/z382dzkk7snk51ka6n4f3b953dcdm8fc-cargo-1.94.1', '/nix/store/ph8jb0mw89p4lfshpp36z70l6r4kg3vh-rustc-wrapper-1.94.1']
+Creating layer 99 from paths: ['/nix/store/d0m3vv3qlh4y1cqkdwbw5zk8dygfkqb8-all-plugins', '/nix/store/arai359zvs0pg7p2gsrq4wlik2kxcq9h-alsa-lib-1.2.15.3-dev', '/nix/store/gbnjk53cjg2vrqm5vkiiby1xn3ljlmiq-alsa-plugins-1.2.12', '/nix/store/65w0lml27apri0vvsq7fnxwpbzzfgdi3-alsa-utils-1.2.14', '/nix/store/1if4i93hh10jkg1qgas275s6pgkf8b7n-cargo-watch-8.5.3', '/nix/store/sm2nq18jjqp4x0sxpl6lrvwl9rx6mvj2-curl-8.19.0-bin', '/nix/store/g6a7agib4hbnvqcny05fk8dfjplw8nkb-dbus-1.16.2', '/nix/store/hx084k7pgz4n0vgkvil9gbcnl8y6p1xf-diffutils-3.12', '/nix/store/am3l5splg3x3yirl43zxkxkfvp6jmcwq-emacs-compat-30.1.0.1', '/nix/store/vhj0dxn3ya2myl2bzdz02hkwv8ylk4m5-emacs-cond-let-20260201.1500', '/nix/store/2hr69y3np9183ywfxvl7vb0fr2sshsxr-emacs-llama-20260301.1253', '/nix/store/fny2flhf38z36spg4vc0p83bqwgxpakp-emacs-magit-20260422.2206', '/nix/store/qhbk6msccbwglmpsmmc97n98p2d19x65-emacs-magit-section-20260422.2206', '/nix/store/9a7464dkjzwbi6cgfcq2fi6kd77c2vrg-emacs-seq-2.24', '/nix/store/8lwn58a6lrahsav3hlpbrc80h7p96kyn-emacs-transient-20260422.1646', '/nix/store/2mf4v67vgr6sqzz6hyyxqpxvlv3wmc0i-emacs-with-editor-20260417.751', '/nix/store/bvcks7c504qgxiiv9hj9c60w40cdi3ny-expand-response-params', '/nix/store/vhsirn9m1ifmnw5g1qczzhvqkx6lw1if-findutils-4.10.0', '/nix/store/qd70v8g0561vm8m33kmnp79z00cgyi5n-gcc-wrapper-15.2.0', '/nix/store/b9jcqjd8gnxr87p7wc91lmbyd90kzlc1-glib-2.86.3-bin', '/nix/store/0rn2xh3zciwdr8sjg79ir79dbr6lnmfb-gnumake-4.4.1', '/nix/store/df79h6la9hpbvd739qzam20j2p2lqnyp-iproute2-6.19.0', '/nix/store/m30dv4zq9hcyfhzn5m399rpknhp3fh1f-iptables-1.8.13-lib', '/nix/store/qvhgrvqhx5xv4wda3q742kp6zl1walzr-less-692', '/nix/store/d5f622hafn4r81b932h6yjj4wcz5hf96-libmnl-1.0.5', '/nix/store/w0s7vax1154rjpc6mxr4shi9xv09qlf5-libnetfilter_conntrack-1.1.1', '/nix/store/w2vppksmdq7c0hqs7pfz9ab7lw0g6ds4-libnfnetlink-1.0.2', '/nix/store/xgjkmmyc1ixkp86w8hik1jnx2i2wjkpb-libsndfile-1.2.2-bin', '/nix/store/vwrr1p03kkqjdq39fxvgq7a0aj2vqyq8-local-bin', '/nix/store/vvg707j9xgklk7j4yqa8s8zxzpgwypsq-ninja-1.13.2', '/nix/store/2xhh47awvfgslpm8fr66icvrwmjl0fia-nodejs-slim-24.14.1-corepack', '/nix/store/zp564phiicll8d53d973gbh8y3iiwlm7-nss-cacert-3.121', '/nix/store/jx13ah7k2zp0w21r2qncpdji93ylcncl-pciutils-3.14.0', '/nix/store/l4zmwc04khi0jvg4lyv3kiyk47wi0y88-pkg-config-0.29.2', '/nix/store/v7mjkia7ki79s5i24ldbzq1khalhgzk0-pkg-config-wrapper-0.29.2', '/nix/store/700xqbpmdb0l21vylk6fg0fmm65y0jap-portaudio-190700_20210406', '/nix/store/5v7plscsjkc8b2xsfz4p0y4c2i97x85l-procps-4.0.6', '/nix/store/77vzx967c0mx998kq8zyrqm7cjag08q7-psmisc-23.7', '/nix/store/ik25jz1pdnx5lxqgggv2lk22yx5dv23p-python3.13-argcomplete-3.6.3', '/nix/store/77p6rnrhbc14aaw7iwf6d7vxl89qa9kj-python3.13-click-8.3.1', '/nix/store/f1y75jrywiwiz99pzgnwz01kfsw8j3vp-python3.13-packaging-25.0', '/nix/store/xi8d79jz4vyz3m87rkngyrw569wvghxc-python3.13-pipx-1.8.0', '/nix/store/3c57yd9s2lxww2vprdr8p22cxax3g97s-python3.13-platformdirs-4.5.1', '/nix/store/bymlp4nc3avyv6k49lbz0lsdywg09hlf-python3.13-userpath-1.9.2', '/nix/store/abq2d8kfixpmgn0sm843pf6jhv5s4qhg-ripgrep-15.1.0', '/nix/store/rhkph0zp39zhbmm05pzv3w1didbvriwx-sound-files', '/nix/store/pilsssjjdxvdphlg2h19p0bfx5q0jzkn-strip.sh', '/nix/store/k80ibyg0agdknj6b3si2ff96hs4k2gfs-tree-2.3.2', '/nix/store/qhw2wiwwmc8hscm80mjfzzlwy82l2j14-wget-1.25.0', '/nix/store/j08h0dwj1l0whj5f5hs2iniavfkj5vns-which-2.23']
+Creating layer 100 with customisation...
+Adding manifests...
+Done.
+/nix/store/g88zhlz8z828yppwv6wgm1b6ywi4cg8f-hode.tar.gz
+
+=== exit status: 0 ===
+=== ls -l result ===
+lrwxrwxrwx 1 jeff users 55 May  7 22:22 result -> /nix/store/g88zhlz8z828yppwv6wgm1b6ywi4cg8f-hode.tar.gz

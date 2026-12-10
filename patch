@@ -1,0 +1,172 @@
+diff --git a/copy-when-rebuilding/bin/claude b/copy-when-rebuilding/bin/claude
+index 3225a3e..fcc60d3 100755
+--- a/copy-when-rebuilding/bin/claude
++++ b/copy-when-rebuilding/bin/claude
+@@ -1,10 +1,11 @@
+ #!/usr/bin/env bash
++# Runs the npm-installed claude, first installing it if this container has no
++# working install yet (or waiting for an install already in progress).
+ set -eu
+
+ prefix="${NPM_CONFIG_PREFIX:-$HOME/.local/npm-global}"
+-real="$prefix/bin/claude"
+-if [ ! -x "$real" ]; then
+-  echo "Bootstrapping Claude Code from npm into $prefix" >&2
+-  update-ai-clis
++if [ ! -e "$prefix/.verified" ]; then
++  echo "Installing Claude Code (first use in this container; takes a few minutes)" >&2
++  update-ai-clis --ensure
+ fi
+-exec "$real" "$@"
++exec "$prefix/bin/claude" "$@"
+diff --git a/copy-when-rebuilding/bin/codex b/copy-when-rebuilding/bin/codex
+index 4ebedd0..27ef75b 100755
+--- a/copy-when-rebuilding/bin/codex
++++ b/copy-when-rebuilding/bin/codex
+@@ -1,10 +1,11 @@
+ #!/usr/bin/env bash
++# Runs the npm-installed codex, first installing it if this container has no
++# working install yet (or waiting for an install already in progress).
+ set -eu
+
+ prefix="${NPM_CONFIG_PREFIX:-$HOME/.local/npm-global}"
+-real="$prefix/bin/codex"
+-if [ ! -x "$real" ]; then
+-  echo "Bootstrapping Codex from npm into $prefix" >&2
+-  update-ai-clis
++if [ ! -e "$prefix/.verified" ]; then
++  echo "Installing Codex (first use in this container; takes a few minutes)" >&2
++  update-ai-clis --ensure
+ fi
+-exec "$real" "$@"
++exec "$prefix/bin/codex" "$@"
+diff --git a/copy-when-rebuilding/bin/update-ai-clis b/copy-when-rebuilding/bin/update-ai-clis
+index ddca997..7a3e91a 100755
+--- a/copy-when-rebuilding/bin/update-ai-clis
++++ b/copy-when-rebuilding/bin/update-ai-clis
+@@ -1,10 +1,46 @@
+ #!/usr/bin/env bash
++# Installs or updates Claude Code and Codex.
++#
++#   update-ai-clis           update, unless one succeeded in the last day
++#   update-ai-clis --force   update now
++#   update-ai-clis --ensure  install only if there is no working install
++#
++# Guarantees, so nothing has to be done by hand on a new container:
++# - Runs are serialized by one lock. A first `claude` in one shell waits
++#   for the background update that .bashrc started in another, instead of
++#   writing into the same directory at the same time.
++# - Each install goes into its own fresh directory and goes live (the
++#   $NPM_CONFIG_PREFIX symlink is switched to it) only after both CLIs
++#   actually run. A failed or half-downloaded install is discarded, never
++#   used, and never replaces a working one.
+ set -eu
+
+ prefix="${NPM_CONFIG_PREFIX:-$HOME/.local/npm-global}"
+-mkdir -p "$prefix/bin" "$prefix/lib/node_modules"
++versions="$HOME/.local/ai-clis"
++state="${XDG_STATE_HOME:-$HOME/.local/state}/ai-cli-updates"
++stamp="$state/last-success"
++mkdir -p "$state" "$versions"
++
++exec 9>"$state/install.lock"
++flock 9
++
++case "${1:-}" in
++  --ensure)
++    [ -e "$prefix/.verified" ] && exit 0 ;;
++  --force) ;;
++  *)
++    if [ -e "$prefix/.verified" ] && [ -e "$stamp" ] \
++       && [ -z "$(find "$stamp" -mtime +0 2>/dev/null)" ]; then
++      exit 0
++    fi ;;
++esac
++
++new="$versions/$(date +%Y%m%d-%H%M%S)"
++mkdir -p "$new"
+ status=0
+-npm install -g @openai/codex@latest @anthropic-ai/claude-code@latest || status=$?
++NPM_CONFIG_PREFIX="$new" npm install -g \
++  --allow-scripts=@anthropic-ai/claude-code \
++  @openai/codex@latest @anthropic-ai/claude-code@latest || status=$?
+
+ # npm keeps every package it downloads in its cache (~/.npm) and never
+ # evicts anything. These daily updates grew it to ~6 GB per container,
+@@ -12,4 +48,21 @@ npm install -g @openai/codex@latest @anthropic-ai/claude-code@latest || status=$
+ # So empty it after every update, whether or not the update succeeded.
+ npm cache clean --force >/dev/null 2>&1 || true
+
+-exit "$status"
++if [ "$status" -ne 0 ] \
++   || ! "$new/bin/claude" --version >/dev/null 2>&1 \
++   || ! "$new/bin/codex" --version >/dev/null 2>&1; then
++  rm -rf "$new"
++  echo "update-ai-clis: install failed or did not run; keeping the current one" >&2
++  exit 1
++fi
++
++touch "$new/.verified"
++# Containers made before this change have a real directory here.
++[ -L "$prefix" ] || rm -rf "$prefix"
++ln -sfn "$new" "$prefix.tmp"
++mv -T "$prefix.tmp" "$prefix"
++touch "$stamp"
++
++# Keep the previous version too, so sessions still running from it don't
++# lose files out from under them; delete anything older.
++ls -1d "$versions"/*/ | sort -r | tail -n +3 | xargs -r rm -rf
+diff --git a/copy-when-rebuilding/home/ubuntu/.bashrc b/copy-when-rebuilding/home/ubuntu/.bashrc
+index b051f7d..2ee27f7 100644
+--- a/copy-when-rebuilding/home/ubuntu/.bashrc
++++ b/copy-when-rebuilding/home/ubuntu/.bashrc
+@@ -3,21 +3,11 @@ case $- in
+   *) return ;;
+ esac
+
++# Keep Claude Code and Codex current. update-ai-clis does nothing if an update
++# already succeeded today, serializes itself with a lock, and never replaces a
++# working install with a broken one, so starting it from every shell is safe.
+ if command -v update-ai-clis >/dev/null 2>&1; then
+-  ai_cli_stamp=${XDG_STATE_HOME:-$HOME/.local/state}/ai-cli-updates/last-success
+-  ai_cli_lock=${XDG_STATE_HOME:-$HOME/.local/state}/ai-cli-updates/lock
+-  mkdir -p "$(dirname "$ai_cli_stamp")"
+-
+-  if [ ! -e "$ai_cli_stamp" ] || find "$ai_cli_stamp" -mtime +0 >/dev/null 2>&1; then
+-    (
+-      if mkdir "$ai_cli_lock" 2>/dev/null; then
+-        trap 'rmdir "$ai_cli_lock"' EXIT
+-        if update-ai-clis >/tmp/update-ai-clis.log 2>&1; then
+-          touch "$ai_cli_stamp"
+-        fi
+-      fi
+-    ) >/dev/null 2>&1 &
+-  fi
++  ( update-ai-clis >>/tmp/update-ai-clis.log 2>&1 & )
+ fi
+
+ # Ensure the shared Claude config (CLAUDE_CONFIG_DIR) is present. The image has
+diff --git a/docker.nix b/docker.nix
+index ae732e7..7d847da 100644
+--- a/docker.nix
++++ b/docker.nix
+@@ -92,6 +92,7 @@ pkgs.dockerTools.buildLayeredImage {
+   contents = (with pkgs; [
+     # shell + core unix
+     bashInteractive coreutils gnused gnugrep findutils gawk which diffutils
++    util-linux    # `flock`, which update-ai-clis uses to serialize installs
+     less procps psmisc iproute2
+
+     # network / TLS / gpg
+@@ -256,7 +257,10 @@ pkgs.dockerTools.buildLayeredImage {
+     Cmd         = [ "${pkgs.bashInteractive}/bin/bash" ];
+     WorkingDir  = "/home/ubuntu";
+     Env = [
+-      "PATH=/home/ubuntu/.local/npm-global/bin:/bin:/usr/bin"
++      # /bin first, so `claude` and `codex` are always the wrappers from
++      # copy-when-rebuilding/bin, which install or repair the npm-installed
++      # CLIs before running them.
++      "PATH=/bin:/usr/bin:/home/ubuntu/.local/npm-global/bin"
+       "PKG_CONFIG_PATH=${pkgConfigPath}"
+       "LD_LIBRARY_PATH=${guiLibraryPath}:${aiCliLibraryPath}"
+       # Where ALSA finds the pipewire pcm/ctl plugins referenced by

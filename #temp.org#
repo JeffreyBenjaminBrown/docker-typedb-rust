@@ -1,0 +1,5 @@
+cd ~/hodal/docker-typedb-rust
+nix-build docker.nix            # or scripts/02-build.sh; keep ./result
+docker load < result            # loads as jeffreybbrown/hode:untested
+docker tag jeffreybbrown/hode:untested jeffreybbrown/hode:latest
+docker stop <skg container> && docker rm <skg container>

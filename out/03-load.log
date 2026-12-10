@@ -1,0 +1,13 @@
+=== date ===
+Thu May  7 10:23:54 PM -05 2026
+
+=== docker load < result ===
+Loaded image: jeffreybbrown/hode:untested
+
+=== docker images | grep -E 'REPOSITORY|hode' ===
+WARNING: This output is designed for human readability. For machine-readable output, please use --format.
+jeffreybbrown/hode:better-sounds   73142f97fd94       4.52GB             0B   U    
+jeffreybbrown/hode:latest          73142f97fd94       4.52GB             0B   U    
+jeffreybbrown/hode:newer-typedb    89916da45a87       4.52GB             0B        
+jeffreybbrown/hode:older           612726fe0a5d       4.97GB             0B        
+jeffreybbrown/hode:untested        564ec8e65253       4.52GB             0B        

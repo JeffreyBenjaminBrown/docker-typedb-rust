@@ -1,0 +1,7 @@
+cd ~/hodal/docker-typedb-rust
+  git fetch ~/hodal/skg/other-projects/docker-typedb-rust claude/ghc
+  git merge --ff-only FETCH_HEAD
+  nix-build docker.nix            # or scripts/02-build.sh; keep ./result
+  docker load < result            # loads as jeffreybbrown/hode:untested
+  docker tag jeffreybbrown/hode:untested jeffreybbrown/hode:latest
+  docker stop <skg container> && docker rm <skg container>
