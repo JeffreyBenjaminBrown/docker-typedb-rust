@@ -2,6 +2,9 @@
 
 let
   typedb  = pkgs.callPackage ./typedb.nix {};
+  # Haskell and Rust, from a pinned nixpkgs, shared with the host
+  # (nix-jbb): see toolchain.nix.
+  toolchain = import ./toolchain.nix;
   emacsWithMagit =
     (pkgs.emacsPackagesFor pkgs.emacs).emacsWithPackages (epkgs: [
       epkgs.magit
@@ -121,8 +124,7 @@ pkgs.dockerTools.buildLayeredImage {
 
     # databases
     sqlite
-    # languages
-    cargo
+    # languages (Haskell and Rust: see toolchain, below)
 
     # python3, plus the libraries the DIY EKG project (docker-isolator's
     # ekg profile) uses: pyserial reads the Arduino and Cerelog boards,
@@ -132,23 +134,7 @@ pkgs.dockerTools.buildLayeredImage {
     (python3.withPackages (ps: with ps; [ pyserial pylsl neurokit2 ]))
 
     pipx
-    rustc
     nodejs_24
-
-    # Haskell: ghc, ghci and runghc. skg runs a user's herald schemes,
-    # Haskell scripts, with runghc, so the libraries such a script
-    # imports are put in GHC's own package database here: a script then
-    # needs no cabal project. (containers, text and bytestring ship with
-    # GHC; aeson, which reads and writes the JSON the server exchanges
-    # with the script, does not.) mtl, transformers, free and
-    # recursion-schemes are for skg's proposed rule language (skg's
-    # 'dsl/' folder): its monads are transformer stacks over a batching
-    # query monad, built on free's free applicative, and its folds and
-    # unfolds are recursion-schemes'. cabal-install is for anything bigger.
-    (haskellPackages.ghcWithPackages (hp: with hp; [
-      aeson containers text bytestring
-      mtl transformers free recursion-schemes ]))
-    cabal-install
 
     # editors
     # Use emacsWithPackages so Magit is on the default load-path of the
@@ -192,8 +178,9 @@ pkgs.dockerTools.buildLayeredImage {
     # receives them via dfu-util. esptool flashes the Cerelog's ESP32.
     arduino-cli dfu-util esptool
 
-    # Rust dev ergonomics (replace `cargo install cargo-watch/cargo-nextest`)
-    cargo-watch cargo-nextest clippy samply
+    # Rust dev ergonomics (replace `cargo install cargo-watch/cargo-nextest`).
+    # (clippy, being tied to rustc's version, is in the toolchain.)
+    cargo-watch cargo-nextest samply
 
     pipewire
     pipewire.jack
@@ -224,7 +211,7 @@ pkgs.dockerTools.buildLayeredImage {
 
     # Local files
     soundFiles
-  ]) ++ (with pkgs.dockerTools; [
+  ]) ++ toolchain.haskell ++ toolchain.rust ++ (with pkgs.dockerTools; [
     usrBinEnv binSh caCertificates
     # NOTE: not using fakeNss because we write our own passwd/group below.
   ]);
@@ -289,6 +276,8 @@ pkgs.dockerTools.buildLayeredImage {
       "USER=ubuntu"
       "NPM_CONFIG_PREFIX=/home/ubuntu/.local/npm-global"
       "RUSTUP_HOME=/home/ubuntu/.rustup"
+      # The standard library's source, for rust-analyzer.
+      "RUST_SRC_PATH=${toolchain.rustSrc}"
       # Inside the project bind-mount, like CLAUDE_CONFIG_DIR below, so
       # the crates cargo downloads outlive a container rebuild. Every
       # project mounted at /home/ubuntu/host keeps its own (skg's
