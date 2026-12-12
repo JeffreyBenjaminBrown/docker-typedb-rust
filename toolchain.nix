@@ -23,6 +23,23 @@ let
 
   # GHC 9.12.4, by its attribute name in nixpkgs.
   ghcVersion = "9124";
+
+  # HLS, for that GHC only (for every GHC it takes far longer). GHC
+  # 9.12.4 panics compiling ghcide's profiling libraries (a GHC bug:
+  # pprPanic in GHC.Core.Subst; seen 2026-12-12, HLS 2.15), so ghcide
+  # is built without them, and so is HLS's own library, which could not
+  # link its profiling build without ghcide's; HLS needs none. HLS's
+  # test suite, which needs ghcide's test utilities, is skipped. The package has both
+  # haskell-language-server and haskell-language-server-wrapper.
+  hls =
+    let
+      inherit (pkgs.haskell.lib.compose) disableLibraryProfiling dontCheck;
+      hsPkgs = pkgs.haskell.packages."ghc${ghcVersion}".override {
+        overrides = self: super: {
+          ghcide = disableLibraryProfiling super.ghcide;
+        };
+      };
+    in dontCheck (disableLibraryProfiling hsPkgs.haskell-language-server);
 in
 {
   # ghc, ghci and runghc, and cabal-install. skg runs a user's herald
@@ -48,10 +65,7 @@ in
   # RUST_SRC_PATH.
   rustSrc = pkgs.rustPlatform.rustLibSrc;
 
-  # Language servers, for an editor: HLS, built for the GHC above
-  # only (for every GHC it takes far longer), and rust-analyzer.
-  editor = [
-    (pkgs.haskell-language-server.override { supportedGhcVersions = [ ghcVersion ]; })
-    pkgs.rust-analyzer
-  ];
+  # Language servers, for an editor: HLS, for the GHC above, and
+  # rust-analyzer.
+  editor = [ hls pkgs.rust-analyzer ];
 }
