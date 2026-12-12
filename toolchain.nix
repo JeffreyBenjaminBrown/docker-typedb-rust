@@ -27,19 +27,23 @@ let
   # HLS, for that GHC only (for every GHC it takes far longer). GHC
   # 9.12.4 panics compiling ghcide's profiling libraries (a GHC bug:
   # pprPanic in GHC.Core.Subst; seen 2026-12-12, HLS 2.15), so ghcide
-  # is built without them, and so is HLS's own library, which could not
-  # link its profiling build without ghcide's; HLS needs none. HLS's
-  # test suite, which needs ghcide's test utilities, is skipped. The package has both
-  # haskell-language-server and haskell-language-server-wrapper.
+  # is built without them. So is every library built on ghcide, since
+  # its profiling build could not find ghcide's: hls-test-utils, and
+  # HLS's own. HLS needs none of them. HLS's test suite is skipped.
+  # The package has both haskell-language-server and
+  # haskell-language-server-wrapper.
   hls =
     let
       inherit (pkgs.haskell.lib.compose) disableLibraryProfiling dontCheck;
       hsPkgs = pkgs.haskell.packages."ghc${ghcVersion}".override {
         overrides = self: super: {
           ghcide = disableLibraryProfiling super.ghcide;
+          hls-test-utils = disableLibraryProfiling super.hls-test-utils;
+          haskell-language-server =
+            dontCheck (disableLibraryProfiling super.haskell-language-server);
         };
       };
-    in dontCheck (disableLibraryProfiling hsPkgs.haskell-language-server);
+    in hsPkgs.haskell-language-server;
 in
 {
   # ghc, ghci and runghc, and cabal-install. skg runs a user's herald
