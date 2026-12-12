@@ -10,8 +10,8 @@
 # scripts/update-toolchain-pin.sh moves the pin, to the snapshot the
 # host's nixos channel is at. Rebuild both sides after.
 let
-  toolchainNixpkgsVersion = "unset";
-  toolchainNixpkgsSha256 = "unset";
+  toolchainNixpkgsVersion = "27.05pre1139489.a349d4b3ce42";
+  toolchainNixpkgsSha256 = "0scsdzqjg8khs2k631gj3xdzhpjy3ix9k059l1gvh9m870cly6zw";
 
   pkgs =
     if toolchainNixpkgsSha256 == "unset"
